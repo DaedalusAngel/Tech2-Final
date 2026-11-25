@@ -1,0 +1,248 @@
+fileFormatVersion: 2
+guid: 5c7fce7cbe2914f48b621a688e2e5dc2
+ModelImporter:
+  serializedVersion: 24300
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Foregrip_4_Material_000
+    second: {fileID: 2100000, guid: b1424d6346c714ec1a9f5550c23d23a0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Foregrip_4_Material_001
+    second: {fileID: 2100000, guid: f7db591179ee04033a125f5016d0324a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Foregrip_4_Material_002
+    second: {fileID: 2100000, guid: 4e33f85bbace740d186a55b30ef4a420, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Foregrip_4_Material_003
+    second: {fileID: 2100000, guid: 5abecd803be824d37a99ca7ca2db7dbf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Foregrip_4_Material_004
+    second: {fileID: 2100000, guid: ce3eef05ba861409f9182104a19271aa, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Foregrip_4_Material_005
+    second: {fileID: 2100000, guid: 7165dbc520f0447e79dd3a51ef176d20, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Foregrip_4_Material_006
+    second: {fileID: 2100000, guid: f84cca2ffa23b4476b61d1b06313e995, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Foregrip_4_Material_007
+    second: {fileID: 2100000, guid: 73cec44e2507241d3ba149ac17565a3f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Foregrip_4_Material_008
+    second: {fileID: 2100000, guid: 2a05b93cee1d9470cb86ef9185be4478, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Foregrip_4_Material_009
+    second: {fileID: 2100000, guid: 4b80b154201ef4216812ef5ad8364b8f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Foregrip_4_Material_010
+    second: {fileID: 2100000, guid: b6c9d0cdf45414e4d9f60d1909fc7151, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Foregrip_4_Material_011
+    second: {fileID: 2100000, guid: 29e7c6ccf680a44eb9c85d69698c0f63, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Foregrip_4_Material_012
+    second: {fileID: 2100000, guid: d4aa4372686404715940b16e2ae11968, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Foregrip_4_Material_013
+    second: {fileID: 2100000, guid: ee7940fb8ebe94474bbf5461454b957a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Foregrip_4_Material_014
+    second: {fileID: 2100000, guid: 841e8e6ec87fd4febaeb1a889cd70e41, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Foregrip_4_Material_015
+    second: {fileID: 2100000, guid: 1384f5e06185949c4a6a6dd8e82b42e7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Foregrip_4_Material_016
+    second: {fileID: 2100000, guid: 7382d046f4c93455188cc21b7e569b11, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Foregrip_4_Material_017
+    second: {fileID: 2100000, guid: bb5749e48bac84bd68900455a8415e80, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Foregrip_4_Material_018
+    second: {fileID: 2100000, guid: 16ee330d71dba40c28afbb8b0e585c81, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Foregrip_4_Material_019
+    second: {fileID: 2100000, guid: 573a67abcf3cd42ce87d859697312c3d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Foregrip_4_Material_020
+    second: {fileID: 2100000, guid: 68d65ee14991d4f09bf8e8289052fed0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Foregrip_4_Material_021
+    second: {fileID: 2100000, guid: cca56743c87dd4568bb75ae397140422, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Foregrip_4_Material_022
+    second: {fileID: 2100000, guid: f76a584cbb17e41d5aa0c393d19cb93b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Foregrip_4_Material_023
+    second: {fileID: 2100000, guid: 4c9efeece134a4d77814612c548b0086, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Foregrip_4_Material_024
+    second: {fileID: 2100000, guid: 84bc1fde5b3e943a99be9d6a9ffdc39b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Foregrip_4_Material_025
+    second: {fileID: 2100000, guid: d8f9846ab501b4d54a085a7f124ece1d, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 0
+    importLights: 0
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 0
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 0
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 416142
+  packageName: LOW POLY MODULAR WEAPON BUNDLE - STARTER PACK
+  packageVersion: 1.0.0
+  assetPath: Assets/ModularWeaponsStarter/Models/Foregrip_4/Foregrip_4.fbx
+  uploadId: 1021314

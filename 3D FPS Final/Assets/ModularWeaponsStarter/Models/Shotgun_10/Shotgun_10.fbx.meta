@@ -1,0 +1,408 @@
+fileFormatVersion: 2
+guid: 96ca0d974138c44ecb1b7e7212f2f5af
+ModelImporter:
+  serializedVersion: 24300
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_000
+    second: {fileID: 2100000, guid: 193bd97dd22da4e1d8ba22513a009a27, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_001
+    second: {fileID: 2100000, guid: 19a6f6d8a963b463682a5b65edb4299b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_002
+    second: {fileID: 2100000, guid: bf8ab9f75a0834308ae53aaa92e27448, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_003
+    second: {fileID: 2100000, guid: 73f024dba57904acfb6018d2bd86cea0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_004
+    second: {fileID: 2100000, guid: 86d5f434865e84736be06ffca5881673, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_005
+    second: {fileID: 2100000, guid: 63d6da11e664440ffa39e0d3f7662522, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_006
+    second: {fileID: 2100000, guid: aac0ea067caed412996f0eadcc6555a1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_007
+    second: {fileID: 2100000, guid: 5a1bb477047d54c04a6f7ebeac5c2aeb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_008
+    second: {fileID: 2100000, guid: 5c0f79c8c3f784ff095e0306de2c1415, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_009
+    second: {fileID: 2100000, guid: 414897efece964e7eaaa8f85766b1aeb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_010
+    second: {fileID: 2100000, guid: 0c415a5b779c045b791237feb7a1881c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_011
+    second: {fileID: 2100000, guid: 424f76395a6dd42af9f7853ada829c54, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_012
+    second: {fileID: 2100000, guid: 499f3d4bda2864285b6c5ee6fbfe2d8f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_013
+    second: {fileID: 2100000, guid: cc6004b6515234abe8d5e1f2ecb1bbde, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_014
+    second: {fileID: 2100000, guid: a82ab94d3dab54cfca4d58ad4e6fa12e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_015
+    second: {fileID: 2100000, guid: ebf0e95ca8d85459880a1e8c4b4ac8d5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_016
+    second: {fileID: 2100000, guid: 55e5b11ac6a60486baff44099441becc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_017
+    second: {fileID: 2100000, guid: 09c8e5ea7f14c4cc9822feab86bb7ece, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_018
+    second: {fileID: 2100000, guid: fd0ab756d99734d30b068a0cd14da480, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_019
+    second: {fileID: 2100000, guid: f1673b6f22afb432089123d5d936ac6b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_020
+    second: {fileID: 2100000, guid: fd085f4ba3a574a95999fbaf02e9b226, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_021
+    second: {fileID: 2100000, guid: 5371c6ae451314591a06a0bb2f2d1d27, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_022
+    second: {fileID: 2100000, guid: c70d58376d5a94410bf168c34991477c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_023
+    second: {fileID: 2100000, guid: a7387aa9b9f344ac6a6a27795ae432ac, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_024
+    second: {fileID: 2100000, guid: 750d76dafe41b456996202604b3f8847, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_025
+    second: {fileID: 2100000, guid: 206b91051bd09412cbbcb312e6329785, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_026
+    second: {fileID: 2100000, guid: e2f8578b31e484431bbb1f756e3f15f7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_027
+    second: {fileID: 2100000, guid: 4964c30a736634831a71ffac48fb07af, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_028
+    second: {fileID: 2100000, guid: 40b93492292ca4c75bf13ca95a6e08ac, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_029
+    second: {fileID: 2100000, guid: bcea3406c5078414a95e45edef0f9336, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_030
+    second: {fileID: 2100000, guid: ef0930d95739843cf9dcbec965ac0303, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_031
+    second: {fileID: 2100000, guid: 92a89f3b4ee464feba0532e1381e1312, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_032
+    second: {fileID: 2100000, guid: c0f2b1b7380784f0890e79ac28576b5f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_033
+    second: {fileID: 2100000, guid: a7c211898c3404027a472b883bb9f30d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_034
+    second: {fileID: 2100000, guid: 9b670edbd17934912aca995dd16778b8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_035
+    second: {fileID: 2100000, guid: a5694ffb1e8dc49e4ab41bdcad19abb0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_036
+    second: {fileID: 2100000, guid: 825c4383e17164af7973c57047389bb6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_037
+    second: {fileID: 2100000, guid: c27caa4945e8b40b2bdb7ad433261c6a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_038
+    second: {fileID: 2100000, guid: e07103d82722f467bafd690501cbcff0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_039
+    second: {fileID: 2100000, guid: ede332c5d66874898bbb5206136d3d31, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_040
+    second: {fileID: 2100000, guid: d8f45e52c24ff4723a677d23dac6b733, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_041
+    second: {fileID: 2100000, guid: b127ea8e8d170427bbca7931051a3981, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_042
+    second: {fileID: 2100000, guid: 0d26facbb0d6940d2af915baed442287, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_043
+    second: {fileID: 2100000, guid: 7b1ab741d452949c3921c76adca70d74, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_044
+    second: {fileID: 2100000, guid: 5556af0e6f77d4a7b9d3ac444dff3629, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_045
+    second: {fileID: 2100000, guid: 449c9b47e88fc46a58db3886be058419, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_046
+    second: {fileID: 2100000, guid: e51bf310e5fab455eac077ba3e33125e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_047
+    second: {fileID: 2100000, guid: 97a8310480c6b4aea903bdd005aa76bf, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_048
+    second: {fileID: 2100000, guid: acb2489960c084eab88237ac37efe81c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_049
+    second: {fileID: 2100000, guid: 622422f69acaf46e789ba59804419203, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_050
+    second: {fileID: 2100000, guid: b54ec6af21380400abca2ab52707fac6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_051
+    second: {fileID: 2100000, guid: e1c03971aefe24d128b26aa2dbaa15a6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_052
+    second: {fileID: 2100000, guid: 790e2deba7c804a98b8f6ace43dd7e87, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_053
+    second: {fileID: 2100000, guid: ec081cbf3e44a44f2895bdd13864b615, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_054
+    second: {fileID: 2100000, guid: 2ccff088411894d739ea05c9d7a06d56, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_055
+    second: {fileID: 2100000, guid: 27038cc116456464c8cc1b138fc965f4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_056
+    second: {fileID: 2100000, guid: dc45dd5ca42ca41f99a43bdb88654384, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Shotgun_10_Material_057
+    second: {fileID: 2100000, guid: 6ebac06f3fb8f490dac8ff8eca62a03d, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 0
+    importLights: 0
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 0
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 0
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 416142
+  packageName: LOW POLY MODULAR WEAPON BUNDLE - STARTER PACK
+  packageVersion: 1.0.0
+  assetPath: Assets/ModularWeaponsStarter/Models/Shotgun_10/Shotgun_10.fbx
+  uploadId: 1021314

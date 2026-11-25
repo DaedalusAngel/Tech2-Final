@@ -1,0 +1,214 @@
+{
+  "revision": "Original_01",
+  "date": "2026-10-15",
+  "fullCartridgeVariants": 9,
+  "independentProjectiles": 9,
+  "modelStates": 18,
+  "families": [
+    "45acp",
+    "556x45",
+    "762x39"
+  ],
+  "prefabFolder": "Prefabs/Ammunition/Original",
+  "scope": "Original fictional exterior variants for the calibers shown in this pack gallery. Static visual props, no automatic loading or ballistic simulation.",
+  "items": [
+    {
+      "id": "Ammo_762x39_Original_01_Full",
+      "family": "762x39",
+      "caliber": "7.62×39",
+      "variantIndex": 1,
+      "state": "full",
+      "folder": "762x39/Ammo_762x39_Original_01_Full",
+      "triangles": 712,
+      "meshes": 2,
+      "finish": "olive_silver"
+    },
+    {
+      "id": "Ammo_762x39_Original_01_Projectile",
+      "family": "762x39",
+      "caliber": "7.62×39",
+      "variantIndex": 1,
+      "state": "projectile",
+      "folder": "762x39/Ammo_762x39_Original_01_Projectile",
+      "triangles": 236,
+      "meshes": 1,
+      "finish": "olive_silver"
+    },
+    {
+      "id": "Ammo_762x39_Original_02_Full",
+      "family": "762x39",
+      "caliber": "7.62×39",
+      "variantIndex": 2,
+      "state": "full",
+      "folder": "762x39/Ammo_762x39_Original_02_Full",
+      "triangles": 712,
+      "meshes": 2,
+      "finish": "copper_silver"
+    },
+    {
+      "id": "Ammo_762x39_Original_02_Projectile",
+      "family": "762x39",
+      "caliber": "7.62×39",
+      "variantIndex": 2,
+      "state": "projectile",
+      "folder": "762x39/Ammo_762x39_Original_02_Projectile",
+      "triangles": 236,
+      "meshes": 1,
+      "finish": "copper_silver"
+    },
+    {
+      "id": "Ammo_762x39_Original_03_Full",
+      "family": "762x39",
+      "caliber": "7.62×39",
+      "variantIndex": 3,
+      "state": "full",
+      "folder": "762x39/Ammo_762x39_Original_03_Full",
+      "triangles": 664,
+      "meshes": 2,
+      "finish": "black_brass"
+    },
+    {
+      "id": "Ammo_762x39_Original_03_Projectile",
+      "family": "762x39",
+      "caliber": "7.62×39",
+      "variantIndex": 3,
+      "state": "projectile",
+      "folder": "762x39/Ammo_762x39_Original_03_Projectile",
+      "triangles": 188,
+      "meshes": 1,
+      "finish": "black_brass"
+    },
+    {
+      "id": "Ammo_556x45_Original_01_Full",
+      "family": "556x45",
+      "caliber": "5.56×45",
+      "variantIndex": 1,
+      "state": "full",
+      "folder": "556x45/Ammo_556x45_Original_01_Full",
+      "triangles": 616,
+      "meshes": 2,
+      "finish": "silver_cyan"
+    },
+    {
+      "id": "Ammo_556x45_Original_01_Projectile",
+      "family": "556x45",
+      "caliber": "5.56×45",
+      "variantIndex": 1,
+      "state": "projectile",
+      "folder": "556x45/Ammo_556x45_Original_01_Projectile",
+      "triangles": 236,
+      "meshes": 1,
+      "finish": "silver_cyan"
+    },
+    {
+      "id": "Ammo_556x45_Original_02_Full",
+      "family": "556x45",
+      "caliber": "5.56×45",
+      "variantIndex": 2,
+      "state": "full",
+      "folder": "556x45/Ammo_556x45_Original_02_Full",
+      "triangles": 616,
+      "meshes": 2,
+      "finish": "slate_gold"
+    },
+    {
+      "id": "Ammo_556x45_Original_02_Projectile",
+      "family": "556x45",
+      "caliber": "5.56×45",
+      "variantIndex": 2,
+      "state": "projectile",
+      "folder": "556x45/Ammo_556x45_Original_02_Projectile",
+      "triangles": 236,
+      "meshes": 1,
+      "finish": "slate_gold"
+    },
+    {
+      "id": "Ammo_556x45_Original_03_Full",
+      "family": "556x45",
+      "caliber": "5.56×45",
+      "variantIndex": 3,
+      "state": "full",
+      "folder": "556x45/Ammo_556x45_Original_03_Full",
+      "triangles": 552,
+      "meshes": 2,
+      "finish": "forest_bronze"
+    },
+    {
+      "id": "Ammo_556x45_Original_03_Projectile",
+      "family": "556x45",
+      "caliber": "5.56×45",
+      "variantIndex": 3,
+      "state": "projectile",
+      "folder": "556x45/Ammo_556x45_Original_03_Projectile",
+      "triangles": 172,
+      "meshes": 1,
+      "finish": "forest_bronze"
+    },
+    {
+      "id": "Ammo_556x45_Original_04_Full",
+      "family": "556x45",
+      "caliber": "5.56×45",
+      "variantIndex": 4,
+      "state": "full",
+      "folder": "556x45/Ammo_556x45_Original_04_Full",
+      "triangles": 568,
+      "meshes": 2,
+      "finish": "oxide_nickel"
+    },
+    {
+      "id": "Ammo_556x45_Original_04_Projectile",
+      "family": "556x45",
+      "caliber": "5.56×45",
+      "variantIndex": 4,
+      "state": "projectile",
+      "folder": "556x45/Ammo_556x45_Original_04_Projectile",
+      "triangles": 188,
+      "meshes": 1,
+      "finish": "oxide_nickel"
+    },
+    {
+      "id": "Ammo_45acp_Original_01_Full",
+      "family": "45acp",
+      "caliber": ".45 ACP",
+      "variantIndex": 1,
+      "state": "full",
+      "folder": "45acp/Ammo_45acp_Original_01_Full",
+      "triangles": 616,
+      "meshes": 2,
+      "finish": "charcoal_ivory"
+    },
+    {
+      "id": "Ammo_45acp_Original_01_Projectile",
+      "family": "45acp",
+      "caliber": ".45 ACP",
+      "variantIndex": 1,
+      "state": "projectile",
+      "folder": "45acp/Ammo_45acp_Original_01_Projectile",
+      "triangles": 236,
+      "meshes": 1,
+      "finish": "charcoal_ivory"
+    },
+    {
+      "id": "Ammo_45acp_Original_02_Full",
+      "family": "45acp",
+      "caliber": ".45 ACP",
+      "variantIndex": 2,
+      "state": "full",
+      "folder": "45acp/Ammo_45acp_Original_02_Full",
+      "triangles": 568,
+      "meshes": 2,
+      "finish": "copper_silver"
+    },
+    {
+      "id": "Ammo_45acp_Original_02_Projectile",
+      "family": "45acp",
+      "caliber": ".45 ACP",
+      "variantIndex": 2,
+      "state": "projectile",
+      "folder": "45acp/Ammo_45acp_Original_02_Projectile",
+      "triangles": 188,
+      "meshes": 1,
+      "finish": "copper_silver"
+    }
+  ]
+}

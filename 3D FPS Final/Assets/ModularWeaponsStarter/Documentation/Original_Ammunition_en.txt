@@ -1,0 +1,5 @@
+ORIGINAL AMMUNITION — 2026-10-15
+
+This pack adds 9 fictional cartridge appearances and 9 matching standalone projectiles (18 prefabs). Each caliber selection matches this pack's weapon photographs.
+
+Unity: Prefabs/Ammunition/Original. Editable Blend/FBX/GLB: Sources/OriginalAmmunition_source.zip. Base Color and metal/roughness finishes are included; Unity prefabs use URP Lit with converted metallic/smoothness maps. Drag the prefabs into a scene to preview. These are static game-art props without loading, firing or ballistic logic. Colors and profiles are fictional, not real ammunition identification. Original_Ammunition.json lists every neutral ID. Existing ammunition, weapons and attachments are retained.

@@ -1,0 +1,298 @@
+fileFormatVersion: 2
+guid: 04e7627b3e8d944938db1ca195c4eadf
+ModelImporter:
+  serializedVersion: 24300
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_16_Material_000
+    second: {fileID: 2100000, guid: 770593c3925fa492890ff6472dd7e983, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_16_Material_001
+    second: {fileID: 2100000, guid: 082c1a4f7d5ad43f7af025adcf9cfae0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_16_Material_002
+    second: {fileID: 2100000, guid: 0b38f32d58f2e4736abbefecc424c499, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_16_Material_003
+    second: {fileID: 2100000, guid: 676d90678e6b14a0ea61e54876e903ae, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_16_Material_004
+    second: {fileID: 2100000, guid: 33327aaf20a5249928fd86d3826d20c8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_16_Material_005
+    second: {fileID: 2100000, guid: 76e770574c2304a9db40809e196c888b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_16_Material_006
+    second: {fileID: 2100000, guid: b95b5613b1f3b4244aa1379897a600c4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_16_Material_007
+    second: {fileID: 2100000, guid: 8a392515b41a64c3f9045619045cc67a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_16_Material_008
+    second: {fileID: 2100000, guid: 10b926407acbf4840aeb2539dbe60e94, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_16_Material_009
+    second: {fileID: 2100000, guid: de508893ba3a145dda6df7316cb4df42, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_16_Material_010
+    second: {fileID: 2100000, guid: b88305f6aecc74ba68137eada3ca9881, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_16_Material_011
+    second: {fileID: 2100000, guid: 49d5da4472b4742399d1321712c6d04b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_16_Material_012
+    second: {fileID: 2100000, guid: cc26b8c19eed44aa0b0309f073143e53, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_16_Material_013
+    second: {fileID: 2100000, guid: 987a155bf15e644ba8dcd79f86bdee5b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_16_Material_014
+    second: {fileID: 2100000, guid: d993a5370ae8e4bb2bbc2d5c7f92f090, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_16_Material_015
+    second: {fileID: 2100000, guid: efdfb769816e34e36a58a4014ebc8c64, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_16_Material_016
+    second: {fileID: 2100000, guid: 981f0d08c493a4c10bf3e1154e0e59f3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_16_Material_017
+    second: {fileID: 2100000, guid: 0d2ba92cd5ef54e33b00a23f5e96132f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_16_Material_018
+    second: {fileID: 2100000, guid: 178a0a558ba9f434f98d11c24866b99c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_16_Material_019
+    second: {fileID: 2100000, guid: edd225fc27a544e289a2dc0e0cda6ced, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_16_Material_020
+    second: {fileID: 2100000, guid: d9cda7528a4ea4110a396407d671f93b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_16_Material_021
+    second: {fileID: 2100000, guid: 70b2426273bc3442a9568299f7db04c9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_16_Material_022
+    second: {fileID: 2100000, guid: 81bb5cc50462742c2a775bd768d93bfb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_16_Material_023
+    second: {fileID: 2100000, guid: 630855b85840e4715a21e1bc60559d42, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_16_Material_024
+    second: {fileID: 2100000, guid: bced5e03be767459892737c9ea18a20f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_16_Material_025
+    second: {fileID: 2100000, guid: 11f257c04f0e04e3c82364588e7bdeba, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_16_Material_026
+    second: {fileID: 2100000, guid: 54859ef877ca64aa3b788a368b8ed2f0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_16_Material_027
+    second: {fileID: 2100000, guid: 72352e4152b224d03ad3e7888bfda33c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_16_Material_028
+    second: {fileID: 2100000, guid: 170f834000c33403ea7c2c7ce25f38cd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_16_Material_029
+    second: {fileID: 2100000, guid: 3cc5998c583c4463b8f2d82bd5c526bb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_16_Material_030
+    second: {fileID: 2100000, guid: 0fa2f034ea8cf41ee879b7fa1441eb84, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_16_Material_031
+    second: {fileID: 2100000, guid: 427a9761081da43b7bd881bb43f8caf9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_16_Material_032
+    second: {fileID: 2100000, guid: 4dc323e88c0624ec0bf270d135eb97aa, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_16_Material_033
+    second: {fileID: 2100000, guid: e8540fe831af0442aac4d1239b72cc43, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_16_Material_034
+    second: {fileID: 2100000, guid: fe43125ce1cc843feb16c58429fe6286, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_16_Material_035
+    second: {fileID: 2100000, guid: 03daf5ffb6a534f0f993c1d35ec86f2b, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 0
+    importLights: 0
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 0
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 0
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 416142
+  packageName: LOW POLY MODULAR WEAPON BUNDLE - STARTER PACK
+  packageVersion: 1.0.0
+  assetPath: Assets/ModularWeaponsStarter/Models/AR_16/AR_16.fbx
+  uploadId: 1021314

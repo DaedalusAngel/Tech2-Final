@@ -1,0 +1,323 @@
+fileFormatVersion: 2
+guid: 38aaa3bf026b04381ab5f665785b60aa
+ModelImporter:
+  serializedVersion: 24300
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_45_Material_000
+    second: {fileID: 2100000, guid: 7fc4b4b3a71424699a3fc60f55cd8fff, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_45_Material_001
+    second: {fileID: 2100000, guid: 2e03242bdebd44c99bff4de3b9c75189, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_45_Material_002
+    second: {fileID: 2100000, guid: 8d2b156c2166d4f4384ed5f2f9ba2e10, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_45_Material_003
+    second: {fileID: 2100000, guid: d0898fe3bf41e43638e37a16f5758cb1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_45_Material_004
+    second: {fileID: 2100000, guid: e7a8d1c097c544a8a8b0a22f3e63e23e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_45_Material_005
+    second: {fileID: 2100000, guid: e1dfab061d2a64dee91c415091cde7d2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_45_Material_006
+    second: {fileID: 2100000, guid: 2a43e1483af3448b892505379ea3215d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_45_Material_007
+    second: {fileID: 2100000, guid: 6c28047eebc6340bc9533876afbbdd6e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_45_Material_008
+    second: {fileID: 2100000, guid: 9bf2f1c073a7445b29e2dd8d3aa3b72e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_45_Material_009
+    second: {fileID: 2100000, guid: 10b1f8c66329b4d218e65e7f662072ed, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_45_Material_010
+    second: {fileID: 2100000, guid: 61ab4707fd0554e5aa9ca447d9e81cae, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_45_Material_011
+    second: {fileID: 2100000, guid: 17a9bea0479424c7ba4fc3f093ce943e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_45_Material_012
+    second: {fileID: 2100000, guid: 04a659b15088946db8da5c5de2bddf6e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_45_Material_013
+    second: {fileID: 2100000, guid: f29ef06d025d74e3f94deb7e70cea5f1, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_45_Material_014
+    second: {fileID: 2100000, guid: f7bc4a7827a6941529fc212bbc507f5c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_45_Material_015
+    second: {fileID: 2100000, guid: 0e0f1e585d9fb4cfaa87b147a367f675, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_45_Material_016
+    second: {fileID: 2100000, guid: 87bb1583ac0af4e279bdcd2da70cd36a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_45_Material_017
+    second: {fileID: 2100000, guid: fb0ccb102dd4b41d78d8ed65a257f1fa, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_45_Material_018
+    second: {fileID: 2100000, guid: edfe59572da3e49fabb29d0c969de31d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_45_Material_019
+    second: {fileID: 2100000, guid: 94bc0d3b793874e1cb921047f17cd1e4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_45_Material_020
+    second: {fileID: 2100000, guid: 660463d09a3cf4160bd063117d80d2ba, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_45_Material_021
+    second: {fileID: 2100000, guid: 7a760d1268efc494db6f92437575cc16, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_45_Material_022
+    second: {fileID: 2100000, guid: aea6e9833243b48338a430793e6c7929, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_45_Material_023
+    second: {fileID: 2100000, guid: 278b8438137f14d8ba62bf30b386d16b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_45_Material_024
+    second: {fileID: 2100000, guid: ddab2f2b1f89545d6af83e6048fb4f49, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_45_Material_025
+    second: {fileID: 2100000, guid: 087a6c6fcdce64b94b3f7ee5f7b3e539, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_45_Material_026
+    second: {fileID: 2100000, guid: 890d652ae05a34e3b8f3245973190cf7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_45_Material_027
+    second: {fileID: 2100000, guid: 04a07e6c457eb44e296b969a90d556a2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_45_Material_028
+    second: {fileID: 2100000, guid: b939e84495cfc4c3f958b94ef025299b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_45_Material_029
+    second: {fileID: 2100000, guid: 298d1444e238a4cf9bc100f189584218, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_45_Material_030
+    second: {fileID: 2100000, guid: 6b1d19ee84f654181bf03992a56c4f67, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_45_Material_031
+    second: {fileID: 2100000, guid: 9bd985bb9d7fd4fa0b00f9bfab7a9432, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_45_Material_032
+    second: {fileID: 2100000, guid: 18f0a75a812b648d5ae058e8b13795f5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_45_Material_033
+    second: {fileID: 2100000, guid: 8ef5444a13a1f43bf8b81248c3df7527, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_45_Material_034
+    second: {fileID: 2100000, guid: 7b77f6543d9f3454ea4d7f8b98c7c003, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_45_Material_035
+    second: {fileID: 2100000, guid: 510df4917db9c41b8bb35afaa634e754, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_45_Material_036
+    second: {fileID: 2100000, guid: d042e3c146e4b451f9a0268e73e94f67, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_45_Material_037
+    second: {fileID: 2100000, guid: 1d002ff80624e4b9a956d80cb1e4d5b0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_45_Material_038
+    second: {fileID: 2100000, guid: 1f2c16007eadb4597905ef2d812568c0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_45_Material_039
+    second: {fileID: 2100000, guid: 7943a18fbfc0f4d2f8e34c37a50f1205, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: AR_45_Material_040
+    second: {fileID: 2100000, guid: 1e18365697ec44046998cd3a923a43c0, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 0
+    importLights: 0
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 0
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 0
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 416142
+  packageName: LOW POLY MODULAR WEAPON BUNDLE - STARTER PACK
+  packageVersion: 1.0.0
+  assetPath: Assets/ModularWeaponsStarter/Models/AR_45/AR_45.fbx
+  uploadId: 1021314

@@ -1,0 +1,393 @@
+fileFormatVersion: 2
+guid: dc46311d65c204ebdbb157aa18ed103a
+ModelImporter:
+  serializedVersion: 24300
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_000
+    second: {fileID: 2100000, guid: 3720200f263d74ce5bf08bb8ac01f477, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_001
+    second: {fileID: 2100000, guid: cf629913668a64247b31d02b88912406, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_002
+    second: {fileID: 2100000, guid: 48afc97ba76b14e1d90c01f9b4f7d88f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_003
+    second: {fileID: 2100000, guid: 81703960a96614f85837896942ea807d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_004
+    second: {fileID: 2100000, guid: 50b38e66fb5fd4fd1b63098edf9d2b88, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_005
+    second: {fileID: 2100000, guid: 0075bfe23d3ac4bcb9c4c1f0ec0487f0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_006
+    second: {fileID: 2100000, guid: fef547b7567254d3f9c117450bafb4bc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_007
+    second: {fileID: 2100000, guid: b26d63134168147b8a4e390025f4375e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_008
+    second: {fileID: 2100000, guid: bfc02a913744846af8bf2b39efc8ba4e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_009
+    second: {fileID: 2100000, guid: b3d425c45e77d47d08fdf6e269e6d599, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_010
+    second: {fileID: 2100000, guid: 32104f6f06dc049d2a6a24d9913f76ca, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_011
+    second: {fileID: 2100000, guid: 18efa7d73210d4da0ad06bb480b2f5bd, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_012
+    second: {fileID: 2100000, guid: cf1a816d359044c4a9a0b215ae8e3200, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_013
+    second: {fileID: 2100000, guid: ecd51f328118a4d39819f989d1147a00, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_014
+    second: {fileID: 2100000, guid: baf726817d1cd474da88b87bc9b7a50d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_015
+    second: {fileID: 2100000, guid: ffb1ebadc9456427f8bd759f63cbf6e0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_016
+    second: {fileID: 2100000, guid: d11e263f8c968494fa42e1bf70f6b649, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_017
+    second: {fileID: 2100000, guid: 51d3f2a098f7d4166860ae5d01b47ebc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_018
+    second: {fileID: 2100000, guid: ca6383bb7ff014bb7b01879ee4859027, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_019
+    second: {fileID: 2100000, guid: c7cd113a0b9d04bc8aed41fa18159515, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_020
+    second: {fileID: 2100000, guid: 4ef2e730edad24ee3bb0c5db7a1e2016, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_021
+    second: {fileID: 2100000, guid: 53e1b5283e63b4cdcad3a3b0efe77b91, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_022
+    second: {fileID: 2100000, guid: e69740e073e5c4fb7ab93e53d40252b3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_023
+    second: {fileID: 2100000, guid: dfa9427bf32f346cab8db95a30569211, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_024
+    second: {fileID: 2100000, guid: 30a143bd26e294b9ba2f930ae1079d46, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_025
+    second: {fileID: 2100000, guid: f48153eced8b746c580312aa097924e4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_026
+    second: {fileID: 2100000, guid: b326b122cbff049d7aca78fbaa0197c5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_027
+    second: {fileID: 2100000, guid: 5db41d52ac0d84de98524d472373f4e3, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_028
+    second: {fileID: 2100000, guid: 52f7061d0c9b247bd95fd815deb9b0d6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_029
+    second: {fileID: 2100000, guid: c5bd62e9aa8944f179fb3cac4f2062bc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_030
+    second: {fileID: 2100000, guid: bf207f5a82fcb45a6a650530daa385ed, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_031
+    second: {fileID: 2100000, guid: bde305e4640964226a2412cdaae95046, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_032
+    second: {fileID: 2100000, guid: b801cb7de92f34b72a8f6d9bbb31c42d, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_033
+    second: {fileID: 2100000, guid: b64c9d511dfad48c9a9cf11747bf7a23, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_034
+    second: {fileID: 2100000, guid: 601d1fad67e974afa879fd5a5633a14c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_035
+    second: {fileID: 2100000, guid: f3cb416d8c8cb4c4a8b2560918a4d952, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_036
+    second: {fileID: 2100000, guid: 6112ba79806e1483fbc8abf628159e0f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_037
+    second: {fileID: 2100000, guid: 747a43bdb5e8142a792e2ada6dcf4ba8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_038
+    second: {fileID: 2100000, guid: 3b3ad4dcb284d4366bb72d60d24c8481, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_039
+    second: {fileID: 2100000, guid: 863b2cbeba5ff4bb3aad6dfe8808e257, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_040
+    second: {fileID: 2100000, guid: 13cb58d7bdd7a4cfea59fb28d2277a24, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_041
+    second: {fileID: 2100000, guid: 233490a4f8d0e40a88eddb9e1baf0498, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_042
+    second: {fileID: 2100000, guid: fbb4d72f28bca41a8b517cff05e8ad13, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_043
+    second: {fileID: 2100000, guid: 694ed792ee1924f6ab1aee7c1ec0bf72, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_044
+    second: {fileID: 2100000, guid: 2f1a7a776bfdb49cd8c05e0f2f36c6f2, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_045
+    second: {fileID: 2100000, guid: 6eef542d487174cbda1e663873b2b43e, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_046
+    second: {fileID: 2100000, guid: 39e63160aa7554f6782463eab2ae9e6c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_047
+    second: {fileID: 2100000, guid: 72a7ccd607d034d9291c12fa52ca0614, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_048
+    second: {fileID: 2100000, guid: 1982624e3ecca4fda9c3f3b81e736a26, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_049
+    second: {fileID: 2100000, guid: 952ca94139141447fa2f9e55b1068c82, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_050
+    second: {fileID: 2100000, guid: 256ab9cb749f44cf28739c04000fa350, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_051
+    second: {fileID: 2100000, guid: 027abdbfa6f5d4ff6a960df47f6be1a7, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_052
+    second: {fileID: 2100000, guid: 0ed2430bdb0fa45059d87f2752f03e51, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_053
+    second: {fileID: 2100000, guid: 66d9ffab593f843579d7c675045067a0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Pistol_9_Material_054
+    second: {fileID: 2100000, guid: 4fd822bc4915847dd83e78436a404c57, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 0
+    importLights: 0
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 0
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 0
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 416142
+  packageName: LOW POLY MODULAR WEAPON BUNDLE - STARTER PACK
+  packageVersion: 1.0.0
+  assetPath: Assets/ModularWeaponsStarter/Models/Pistol_9/Pistol_9.fbx
+  uploadId: 1021314

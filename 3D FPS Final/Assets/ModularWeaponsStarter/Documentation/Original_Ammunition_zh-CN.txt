@@ -1,0 +1,5 @@
+原创弹药 — 2026-10-15
+
+新增 9 款虚构弹药外观与 9 个对应的独立弹头，共 18 个预制体。口径按本包枪械照片分配。
+
+Unity 路径：Prefabs/Ammunition/Original。可编辑 Blend、FBX 和 GLB 位于 Sources/OriginalAmmunition_source.zip。保留基础颜色与金属/粗糙度组合，Unity 使用 URP Lit 及转换后的金属/光滑度贴图。将预制体拖入场景即可预览。这些是静态游戏美术道具，不含装填、射击或弹道逻辑；造型与配色为虚构设计。Original_Ammunition.json 列出中性编号。原有弹药、枪械和配件全部保留。

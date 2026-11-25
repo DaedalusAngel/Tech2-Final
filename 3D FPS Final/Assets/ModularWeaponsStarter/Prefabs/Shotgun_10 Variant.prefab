@@ -1,0 +1,123 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1234372159250352140
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 5825704162828106905}
+  m_Layer: 0
+  m_Name: FirePoint
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &5825704162828106905
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1234372159250352140}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: -0.017210007, y: 0.0232, z: 0.7279}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 4414458452113481035}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1001 &7795495982861803626
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 5867175299934305569, guid: ac6285b0a6cb047d1a200db5a726ccc6, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -0.6849
+      objectReference: {fileID: 0}
+    - target: {fileID: 5867175299934305569, guid: ac6285b0a6cb047d1a200db5a726ccc6, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 5.49
+      objectReference: {fileID: 0}
+    - target: {fileID: 5867175299934305569, guid: ac6285b0a6cb047d1a200db5a726ccc6, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 10.08305
+      objectReference: {fileID: 0}
+    - target: {fileID: 5867175299934305569, guid: ac6285b0a6cb047d1a200db5a726ccc6, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 5867175299934305569, guid: ac6285b0a6cb047d1a200db5a726ccc6, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5867175299934305569, guid: ac6285b0a6cb047d1a200db5a726ccc6, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5867175299934305569, guid: ac6285b0a6cb047d1a200db5a726ccc6, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5867175299934305569, guid: ac6285b0a6cb047d1a200db5a726ccc6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5867175299934305569, guid: ac6285b0a6cb047d1a200db5a726ccc6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5867175299934305569, guid: ac6285b0a6cb047d1a200db5a726ccc6, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 6842886120796207690, guid: ac6285b0a6cb047d1a200db5a726ccc6, type: 3}
+      propertyPath: m_Name
+      value: Shotgun_10 Variant
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects:
+    - targetCorrespondingSourceObject: {fileID: 5867175299934305569, guid: ac6285b0a6cb047d1a200db5a726ccc6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 5825704162828106905}
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 6842886120796207690, guid: ac6285b0a6cb047d1a200db5a726ccc6, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2267352936823652760}
+  m_SourcePrefab: {fileID: 100100000, guid: ac6285b0a6cb047d1a200db5a726ccc6, type: 3}
+--- !u!1 &3664235615025912352 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6842886120796207690, guid: ac6285b0a6cb047d1a200db5a726ccc6, type: 3}
+  m_PrefabInstance: {fileID: 7795495982861803626}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2267352936823652760
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3664235615025912352}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 75f3a7c6a38f08844a3b74c432cb0087, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::WeaponFire
+  FirePoint: {fileID: 5825704162828106905}
+  ShootForce: 1000
+  BulletPrefab: {fileID: 0}
+  FireRate: 0.5
+  ShootCooldown: 0.5
+--- !u!4 &4414458452113481035 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 5867175299934305569, guid: ac6285b0a6cb047d1a200db5a726ccc6, type: 3}
+  m_PrefabInstance: {fileID: 7795495982861803626}
+  m_PrefabAsset: {fileID: 0}

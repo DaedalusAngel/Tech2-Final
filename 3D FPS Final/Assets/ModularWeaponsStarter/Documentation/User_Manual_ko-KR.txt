@@ -1,0 +1,63 @@
+LOW POLY MODULAR WEAPON BUNDLE - STARTER PACK
+사용 설명서
+KK Models | 1.0.0
+
+1. 패키지 구성
+무기 5종, 부착물 36종, 탄약 외형／상태 117개와 독립된 빈 클립 1개가 포함됩니다. Unity 프리팹은 총 174개로 기본 에셋 159개, 커스텀 무기 5개, 전환 가능한 구성 5개, 추가 장착 예제 5개입니다. 데모 씬 2개, URP 머티리얼 622개, PNG 이미지 파일 152개를 제공합니다. 다른 파일 형식이나 지오메트리를 공유하는 변형은 별도의 고유 형태로 세지 않습니다.
+선택형 위장 패턴 20종이 포함됩니다. 파일을 쉽게 찾을 수 있도록 모든 언어에서 에셋 ID는 동일합니다. 설명서는 영어, 중국어 간체, 일본어, 한국어로 제공하며 선택형 워크벤치 UI는 8개 언어를 지원합니다.
+
+2. Unity에서 시작하기
+URP 프로젝트를 사용하세요. 테스트 환경은 macOS Metal, Unity 6000.3.21f1, URP 17.3.0입니다. Package Manager에서 Universal RP를 설치하고 Project Settings > Graphics 및 이를 재정의하는 Quality 설정에 URP 파이프라인 에셋을 지정하세요.
+Asset Store에서 다운로드한 패키지를 임포트하세요. 별도의 전체 배포 폴더를 사용하는 경우 Unity/ModularWeaponsStarter_URP.unitypackage를 임포트합니다. 임포트 루트는 Assets/ModularWeaponsStarter입니다.
+루트 아래 Scenes/StarterWeapons.unity 또는 Scenes/StarterComponents.unity를 여세요. Play Mode의 Native／Configured 버튼으로 다섯 무기의 기본／커스텀 구성을 전환합니다. Prefabs/Weapons, Prefabs/Components 또는 Prefabs/Ammunition에서 에셋을 자신의 씬으로 드래그하세요.
+루트는 미터 단위, 스케일 1, 전방 +Z입니다. 자식 부품의 장착 Transform을 초기화하지 마세요. Built-in／HDRP 머티리얼은 포함하지 않으며 Windows 실기기 실행은 미검증입니다.
+
+3. 구성 및 페어 색상
+커스텀 프리팹에는 필요한 지오메트리와 머티리얼이 포함됩니다. 편집 전에 복사하세요. StarterConfiguration.SetConfigured(bool)은 제공된 정적 구성을 전환하며 새 부착물의 위치를 계산하지 않습니다.
+StarterFinishGroups는 material1＋metal1, material2＋metal2 두 쌍을 관리합니다. SetPair(1, bodyColor, metalColor) 또는 SetPair(2, bodyColor, metalColor)로 텍스처와 PBR 반응을 유지하면서 색상을 바꾸고 RestoreOriginalFinishes로 기본 상태를 복원합니다. 다른 스크립트도 renderer property blocks를 사용한다면 적용 주체를 조정하세요. 공유 머티리얼을 직접 편집하면 이를 참조하는 모든 에셋에 영향을 줍니다.
+렌즈와 레티클은 별도 머티리얼을 유지합니다. 각 조준경 프리팹에는 레티클이 이미 한 개 있으므로 평면을 추가로 겹치지 마세요.
+Foregrip_21, TacticalDevice_7, Optic_Reflex_17, Optic_Scope_9, Stock_18은 AR_45 기본 소켓에서 확인한 추가 예제를 Prefabs/Alternatives에 제공합니다. 지지 핸드가드／레일이나 무기를 바꾸면 별도의 장착 확인이 필요합니다.
+
+4. 선택형 브라우저 워크벤치
+Unity의 Source/Workbench_source.zip을 Assets 밖의 쓰기 가능한 폴더에 압축 해제하세요. 별도의 전체 배포본에서는 바깥 Workbench 폴더를 여세요. Start.bat, Start.command와 내부 Workbench 폴더를 같은 위치에 유지하세요.
+Python 3.8 이상이 필요하며 추가 Python 패키지는 필요 없습니다. Windows에서는 Start.bat, macOS에서는 Start.command를 더블클릭하세요. 서버 터미널을 열어 두고 Ctrl+C로 종료합니다. 워크벤치의 index.html을 직접 열지 마세요.
+실행 스크립트가 있는 폴더에서 python3 Workbench/Start.py --port 8791을 실행할 수도 있습니다. Windows는 py -3 Workbench/Start.py --port 8791입니다. 다른 제품이 8790 포트를 사용 중일 때 이용하세요.
+무기와 장착 지점을 선택하면 호환되는 동봉 부착물이 표시됩니다. Import로 Configurations의 JSON을 불러오세요. _Bare는 기본 상태를 복원하고 다른 파일은 준비된 구성을 불러옵니다. Alternatives에는 추가 예제 다섯 개가 있습니다. 소스 압축 파일에서는 Configurations가 실행 스크립트 옆에 있고, 전체 배포본에서는 패키지 루트에 있습니다. 종료 전 Export로 자신의 구성을 저장하세요. 브라우저 JSON은 Unity 프리팹 임포트 형식이 아닙니다.
+상단 메뉴는 영어, 중국어 간체, 일본어, 스페인어, 프랑스어, 한국어, 러시아어, 이탈리아어와 Dark／Light 배경을 지원합니다. 저장이 허용되면 브라우저 출처별로 설정을 기억하며 포트가 달라지면 별도 저장 영역을 사용합니다.
+
+5. 탄약 및 빈 클립
+117개 항목은 완성 탄약 외형 58개, 탄두 상태 52개, 탄피 상태 7개로 구성되며 일부 외형은 지오메트리를 공유합니다. 기존 형태만 포함하고 없는 탄두／탄피를 새로 만들지 않았습니다. 다섯 구경과 수량은 아래 표를 확인하세요.
+Unity에서는 Prefabs/Ammunition을 사용하세요. 이름 끝의 _Full, _Projectile, _Case는 완성 탄약, 탄두, 탄피를 나타냅니다. 여러 변형이 하나의 탄피를 공유할 수 있어 탄피 번호는 독립적입니다. AmmoClip_1은 AR_43에 대응하는 독립된 빈 클립으로 117개 항목에 포함되지 않습니다.
+원하는 프리팹을 씬으로 드래그하여 정적 소품으로 배치하세요. 탄약과 클립은 무기 워크벤치를 통해 장착하지 않습니다. 자동 장전, 탄피 배출, 탄창 채우기, 탄도 로직은 포함하지 않습니다.
+별도 전체 배포본의 Ammunition에는 편집 가능한 BLEND, FBX, GLB가 있습니다. 원시 FBX는 머티리얼 채널을 다시 연결해야 할 수 있지만 Unity 프리팹에는 URP 머티리얼이 지정되어 있습니다.
+
+6. Unity에서 위장 적용하기
+Textures/Camouflage의 Texture_18–Texture_37은 1024 × 1024 sRGB 베이스 컬러 PNG 20장입니다. Materials/Camouflage에는 URP Lit 예제 20개가 있습니다. 4096 × 4096 선택용 아틀라스도 제공되지만 각 타일의 유효 해상도는 768 × 768이며 패턴마다 4K 디테일이 있는 것은 아닙니다. 디테일과 경계 번짐 방지를 위해 개별 이미지를 우선 사용하세요.
+프리팹과 선택한 머티리얼을 복제하고 대상 불투명 메시／머티리얼 슬롯에만 예제를 지정하세요. 기본값은 흰색 틴트, metallic 0, smoothness 0.35이며 표면에 맞게 조정할 수 있습니다. 기존 노멀／금속 맵을 유지하려면 원래 머티리얼을 복제한 뒤 Base Map만 교체하고 결과를 확인하세요.
+기존 모델 UV를 사용하므로 이음새와 왜곡은 UV 배치에 따라 달라집니다. 베이스 컬러만 제공하며 완전한 PBR 세트가 아닙니다. 이음새 없는 반복 타일링은 미검증입니다. 적절한 경우 Clamp와 단일 0–1 UV 영역을 사용하세요. 런타임 텍스처 전환 기능은 제공하지 않습니다.
+아틀라스 항목과 왼쪽 아래 기준 UV 좌표는 Documentation/Camouflage.json에 있습니다. 계산식은 atlasUV = localUV * scale + offset입니다. 렌즈와 레티클은 기존 머티리얼을 유지하세요. 기본 프리팹의 원래 마감은 변경하지 않았습니다.
+
+7. 워크벤치에서 위장 적용하기
+Surfaces를 열어 대상 표면 그룹을 선택하고 Texture_18–Texture_37을 지정하세요. 반복하지 않는 투영에는 Decal을 사용하고 크기와 위치를 조정합니다. Restore로 해당 그룹의 원래 마감을 복원할 수 있습니다.
+워크벤치는 투영 방식이며 Unity 예제는 모델 UV를 사용합니다. 따라서 브라우저 구성과 Unity의 위장 배치가 완전히 같다는 보장은 없습니다. 브라우저 결과를 다시 사용하려면 구성을 기록하거나 내보내세요.
+
+8. 문제 해결 및 기능 범위
+분홍색 머티리얼: 활성 URP 파이프라인과 머티리얼／텍스처 의존 파일의 전체 임포트 여부를 확인하세요. 이미지 누락은 해당 참조와 URP 머티리얼을 확인하고 모든 슬롯을 일괄 교체하지 마세요.
+워크벤치 빈 화면／연결 거부: 로컬 서버 실행, 표시된 HTTP 주소, Python 설치와 포트 충돌을 확인하세요. 포트 변경은 브라우저 설정 저장 위치도 바꿉니다.
+색상 변경 후 이상: 색상 덮어쓰기를 복원하고 material／metal 쌍과 공유 머티리얼의 편집 여부를 확인하세요. 렌즈나 레티클에 위장을 적용하지 마세요.
+이 패키지는 정적 모듈식 아트 에셋입니다. 리깅, 애니메이션, 게임플레이 컨트롤러, 발사 로직, 오디오, 콜라이더, LOD는 포함하지 않습니다. 조준경은 시각적 에셋으로 보정된 줌이나 광학 시뮬레이션이 없습니다. 호환성은 기록된 예제 범위이며 새 무기는 별도 확인이 필요합니다.
+위장 베이스 컬러 20종은 AI로 생성했습니다. 다른 AI 보조 단계와 수동 검토는 Documentation/AI_Workflow.txt에 공개되어 있습니다. 워크벤치에 Third-Party Notices.txt와 Three.js MIT 라이선스를 유지하세요.
+
+무기 | 구경 | 완성 탄약 | 탄두 | 탄피
+AR_45 | 5.56 x 45 mm | 13 | 13 | 1
+AR_16 | 7.62 x 39 mm | 10 | 10 | 1
+Pistol_9 | .45 ACP | 9 | 9 | 3
+Shotgun_10 | 12 Gauge | 23 | 17 | 1
+AR_43 | 7.62 x 63 mm | 3 | 3 | 1
+
+
+오리지널 탄약 — 2026-10-15
+
+가상의 탄약 외형 9종과 이에 대응하는 독립 탄두 9종, 총 18개의 프리팹이 추가되었습니다. 구경은 이 팩의 무기 사진에 맞춰 구성했습니다.
+
+Unity: Prefabs/Ammunition/Original. 편집용 Blend·FBX·GLB: Sources/OriginalAmmunition_source.zip. 기본 색상과 금속성·거칠기 표현을 유지하며, Unity에서는 URP Lit과 변환된 금속성·매끄러움 맵을 사용합니다. 프리팹을 장면에 끌어다 놓아 확인할 수 있습니다. 장전·발사·탄도 로직이 없는 정적 게임 아트 소품이며, 형태와 색상은 가상의 디자인입니다. 중립 ID 목록은 Original_Ammunition.json을 참고하세요. 기존 탄약·무기·부착물은 유지됩니다.

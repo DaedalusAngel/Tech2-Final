@@ -1,0 +1,20 @@
+{
+  "date": "2026-10-15",
+  "revision": "Original_01",
+  "status": "locally_validated",
+  "addedOriginalVariants": 9,
+  "addedOriginalStates": 18,
+  "totalPrefabs": 192,
+  "materials": 676,
+  "savedPrefabDependencies": true,
+  "originalGeometryUVNormals": true,
+  "convertedPBRMaterialsChecked": 17,
+  "officialValidator": {
+    "Pass": 36,
+    "Warning": 1
+  },
+  "testScope": "Unity 6000.3.21f1 / URP 17.3.0 / macOS Metal; imported new models, verified saved original prefab geometry and all existing prefab dependencies. Original ammo render inspected separately.",
+  "newCleanImport": false,
+  "newPlayerBuild": false,
+  "windowsExecution": "not_tested"
+}

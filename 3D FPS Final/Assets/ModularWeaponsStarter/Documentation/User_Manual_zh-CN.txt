@@ -1,0 +1,63 @@
+LOW POLY MODULAR WEAPON BUNDLE - STARTER PACK
+使用手册
+KK Models | 1.0.0
+
+1. 资源包内容
+包含 5 款武器、36 件配件、117 个弹药外观／状态条目和 1 个独立空弹夹。Unity 共 174 个预制体：159 个基础资源、5 个改装武器、5 个可切换组合及 5 个额外适配示例；另有 2 个演示场景、622 个 URP 材质和 152 个 PNG 图像文件。不同文件格式及共用几何的变体不算额外独立造型。
+附带 20 款可选迷彩图案。各语言保留相同资源编号，便于查找文件。本手册提供英文、简体中文、日文、韩文；可选工作台界面支持八种语言。
+
+2. 在 Unity 中开始
+使用 URP 项目。已测试环境为 macOS Metal、Unity 6000.3.21f1、URP 17.3.0。在 Package Manager 安装 Universal RP，并在 Project Settings > Graphics 及覆盖该设置的 Quality 等级中指定 URP 管线资源。
+导入从 Asset Store 下载的包；若使用独立完整交付目录，则导入 Unity/ModularWeaponsStarter_URP.unitypackage。导入后的根目录是 Assets/ModularWeaponsStarter。
+打开根目录内的 Scenes/StarterWeapons.unity 或 Scenes/StarterComponents.unity。进入 Play Mode 后，Native／Configured 按钮切换五款示例的原装／改装状态。可从 Prefabs/Weapons、Prefabs/Components 或 Prefabs/Ammunition 拖入资源到自己的场景。
+根节点以米为单位、缩放为 1、+Z 为前方。不要重置子零件的安装变换。不含 Built-in／HDRP 材质配置；Windows 实机运行尚未测试。
+
+3. 组合与双组配色
+改装预制体已包含所需几何和材质。编辑前先复制。StarterConfiguration.SetConfigured(bool) 用于切换提供的静态组合，不会自动计算新配件的安装位置。
+StarterFinishGroups 保留两组配色：material1＋metal1、material2＋metal2。SetPair(1, bodyColor, metalColor) 或 SetPair(2, bodyColor, metalColor) 调整颜色并保留贴图及 PBR 响应；RestoreOriginalFinishes 恢复组件默认状态。若其他脚本也使用 renderer property blocks，应协调覆盖关系。直接改共享材质会影响所有引用它的资源。
+镜片和准星图案使用独立材质。每个瞄准镜预制体已有一份准星图案，不要再叠加平面。
+Foregrip_21、TacticalDevice_7、Optic_Reflex_17、Optic_Scope_9、Stock_18 另有基于 AR_45 原装挂点的已检查示例，位于 Prefabs/Alternatives。更换支撑护木／导轨或使用其他武器，需要重新检查适配。
+
+4. 可选浏览器工作台
+在 Unity 导入目录中，将 Source/Workbench_source.zip 解压到 Assets 之外的可写目录。使用独立完整交付时，打开外层 Workbench 文件夹。Start.bat、Start.command 与内层 Workbench 文件夹须保持相邻。
+安装 Python 3.8 或更高版本，无需额外 Python 库。Windows 双击 Start.bat；macOS 双击 Start.command。保持服务器终端打开，Ctrl+C 停止。不要直接打开工作台的 index.html。
+也可在启动脚本所在目录运行：python3 Workbench/Start.py --port 8791。Windows 使用：py -3 Workbench/Start.py --port 8791。其他产品占用 8790 端口时可用此方法。
+选择武器及挂点，即可查看包内兼容配件。用 Import 导入 Configurations 中的 JSON：_Bare 恢复原装，其余加载预设改装；Alternatives 提供五个额外适配示例。源码压缩包内 Configurations 与启动脚本相邻；独立完整交付的 Configurations 位于包根目录。关闭前用 Export 导出自己的配置。浏览器 JSON 不能直接作为 Unity 预制体导入。
+顶部菜单支持英文、简体中文、日文、西班牙文、法文、韩文、俄文、意大利文及 Dark／Light 背景。浏览器允许存储时会按来源保存偏好；端口改变后会使用另一份偏好记录。
+
+5. 弹药与空弹夹
+117 个条目由 58 个完整弹药外观、52 个弹头状态和 7 个弹壳状态组成，部分外观共用几何。仅包含已有弹形，不补造缺失的弹头／弹壳状态。五种口径及数量见下表。
+Unity 中使用 Prefabs/Ammunition。名称末尾 _Full、_Projectile、_Case 分别表示完整弹药、弹头和弹壳；弹壳编号独立，因为多个变体可能共用一个弹壳。AmmoClip_1 是对应 AR_43 的独立空弹夹，不计入上述 117 个条目。
+把所需预制体拖入场景，作为静态道具摆放。弹药和弹夹不通过武器工作台安装；不含自动装填、抛壳、弹匣填充及弹道逻辑。
+独立完整交付的 Ammunition 内提供可编辑 BLEND、FBX、GLB。原始 FBX 可能需要重接材质通道；Unity 预制体已分配好 URP 材质。
+
+6. 在 Unity 中使用迷彩
+Textures/Camouflage 中的 Texture_18–Texture_37 为 20 张独立的 1024 × 1024 sRGB 基础色 PNG。Materials/Camouflage 提供 20 个 URP Lit 示例。另有 4096 × 4096 选用图集，每个图块有效像素为 768 × 768，并非每款图案都有 4K 细节。优先使用独立图片以保留更多细节并减少图集渗色。
+先复制预制体和所选材质，只给目标不透明网格／材质槽分配示例材质。示例默认白色叠色、metallic 0、smoothness 0.35，可按表面调整。若要保留已有法线和金属贴图，复制原材质后只更换 Base Map，并检查结果。
+迷彩使用模型现有 UV，接缝和拉伸取决于 UV 排布。这些是基础色图案，不是完整 PBR 贴图套装；未验证无缝重复。适合时使用 Clamp 和单一 0–1 UV 区域。示例未提供运行时贴图切换器。
+图集条目及左下角坐标见 Documentation/Camouflage.json：atlasUV = localUV * scale + offset。镜片和准星保留原材质，基础预制体的默认配色没有改变。
+
+7. 在工作台中使用迷彩
+打开 Surfaces，选择要处理的表面组，再选 Texture_18–Texture_37。使用 Decal 进行非重复投射，并调整缩放及位置。Restore 可恢复该组原始材质外观。
+工作台采用投射，Unity 示例材质采用模型 UV，所以浏览器配置不会保证在 Unity 中得到完全相同的迷彩分布。需要复用浏览器结果时，请记录或导出配置。
+
+8. 排错与功能范围
+材质变粉：检查 URP 是否启用，并完整导入材质和贴图依赖。贴图缺失：检查具体图像引用及 URP 材质，避免直接替换所有材质槽。
+工作台空白或拒绝连接：检查本地服务器是否运行，使用终端提供的 HTTP 地址，检查 Python 和端口冲突。改端口也会改变浏览器偏好的存储位置。
+改色后外观异常：先恢复颜色覆盖，检查 material／metal 分组，以及是否误改了共享材质。不要把迷彩应用到镜片或准星。
+本包为静态模块化美术资源，不含骨骼绑定、动画、玩法控制器、射击逻辑、音效、碰撞体或 LOD。瞄准镜为视觉资源，不含标定变焦或光学模拟。兼容性以记录的示例为限，新宿主需另行检查。
+20 款迷彩基础色图案由 AI 生成。其他 AI 辅助步骤及人工审查说明见 Documentation/AI_Workflow.txt。工作台须保留 Third-Party Notices.txt 和 Three.js 的 MIT 许可证。
+
+武器 | 口径 | 完整弹药 | 弹头 | 弹壳
+AR_45 | 5.56 x 45 mm | 13 | 13 | 1
+AR_16 | 7.62 x 39 mm | 10 | 10 | 1
+Pistol_9 | .45 ACP | 9 | 9 | 3
+Shotgun_10 | 12 Gauge | 23 | 17 | 1
+AR_43 | 7.62 x 63 mm | 3 | 3 | 1
+
+
+原创弹药 — 2026-10-15
+
+新增 9 款虚构弹药外观与 9 个对应的独立弹头，共 18 个预制体。口径按本包枪械照片分配。
+
+Unity 路径：Prefabs/Ammunition/Original。可编辑 Blend、FBX 和 GLB 位于 Sources/OriginalAmmunition_source.zip。保留基础颜色与金属/粗糙度组合，Unity 使用 URP Lit 及转换后的金属/光滑度贴图。将预制体拖入场景即可预览。这些是静态游戏美术道具，不含装填、射击或弹道逻辑；造型与配色为虚构设计。Original_Ammunition.json 列出中性编号。原有弹药、枪械和配件全部保留。

@@ -1,0 +1,233 @@
+fileFormatVersion: 2
+guid: dacda6aed6c954b90ac37e58be45a481
+ModelImporter:
+  serializedVersion: 24300
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Optic_Reflex_6_Material_000
+    second: {fileID: 2100000, guid: 1ac9dfca217164374ac859e76c12b1fb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Optic_Reflex_6_Material_001
+    second: {fileID: 2100000, guid: 34a209fc904c74bb8855ba4c9e69a958, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Optic_Reflex_6_Material_002
+    second: {fileID: 2100000, guid: a8cba4932bc5d460fa76ac263a9bd902, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Optic_Reflex_6_Material_003
+    second: {fileID: 2100000, guid: 29aa72207efcd49faacabd4cda6d293c, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Optic_Reflex_6_Material_004
+    second: {fileID: 2100000, guid: 2ccb650283faf4e9887d4da43077c638, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Optic_Reflex_6_Material_005
+    second: {fileID: 2100000, guid: 24707b04cd8da43399cf23941850db18, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Optic_Reflex_6_Material_006
+    second: {fileID: 2100000, guid: 197e27decc0ad4405acaddc51e56f6e8, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Optic_Reflex_6_Material_007
+    second: {fileID: 2100000, guid: bb51f26d189174dfa8336f8e204acf66, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Optic_Reflex_6_Material_008
+    second: {fileID: 2100000, guid: 904e1ca5504ee49e7b6fedee419ee8d9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Optic_Reflex_6_Material_009
+    second: {fileID: 2100000, guid: dc6f0ca572f964378b3d66780f65427b, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Optic_Reflex_6_Material_010
+    second: {fileID: 2100000, guid: 3ab81e9d5d2bd4ca8940fcca9b8e7453, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Optic_Reflex_6_Material_011
+    second: {fileID: 2100000, guid: 1bba1715b38064373a16955d086f36ca, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Optic_Reflex_6_Material_012
+    second: {fileID: 2100000, guid: 8b8d0c6142e484365978b8960809c6b4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Optic_Reflex_6_Material_013
+    second: {fileID: 2100000, guid: c0f23affbd2a1408d91304e3594113f6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Optic_Reflex_6_Material_014
+    second: {fileID: 2100000, guid: 87574b0f5e7f246718eb12f66ad1cb52, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Optic_Reflex_6_Material_015
+    second: {fileID: 2100000, guid: e1d2a0d63e9e947e68f9b38e6fb49ce5, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Optic_Reflex_6_Material_016
+    second: {fileID: 2100000, guid: d89a5724c94524fa6b165d95b9026d96, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Optic_Reflex_6_Material_017
+    second: {fileID: 2100000, guid: 991aeff08c5cb4898ba0afa08d444c26, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Optic_Reflex_6_Material_018
+    second: {fileID: 2100000, guid: 55ee8c9dcd0284a18938d13e1dc86bf0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Optic_Reflex_6_Material_019
+    second: {fileID: 2100000, guid: 0f4b56c4ee3294858bf24feb53bc95e4, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Optic_Reflex_6_Material_020
+    second: {fileID: 2100000, guid: 968791d656fe54228ad92d7440ed3619, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Optic_Reflex_6_Material_021
+    second: {fileID: 2100000, guid: 953b94147b4a440b98afa746ee567ccc, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: Optic_Reflex_6_Material_022
+    second: {fileID: 2100000, guid: e16d4020893da411f8765ee751b91580, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 0
+    importLights: 0
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 0
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 0
+  humanDescription:
+    serializedVersion: 3
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 2
+  humanoidOversampling: 1
+  avatarSetup: 0
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 416142
+  packageName: LOW POLY MODULAR WEAPON BUNDLE - STARTER PACK
+  packageVersion: 1.0.0
+  assetPath: Assets/ModularWeaponsStarter/Models/Optic_Reflex_6/Optic_Reflex_6.fbx
+  uploadId: 1021314

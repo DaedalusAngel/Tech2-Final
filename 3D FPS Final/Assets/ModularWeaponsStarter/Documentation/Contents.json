@@ -1,0 +1,2129 @@
+{
+  "title": "LOW POLY MODULAR WEAPON BUNDLE - STARTER PACK",
+  "weapons": 5,
+  "attachments": 36,
+  "modelAssets": 177,
+  "nativePrefabs": 177,
+  "configuredPrefabs": 5,
+  "switchablePrefabs": 5,
+  "items": [
+    {
+      "id": "AR_45",
+      "type": "weapon",
+      "candidate": false,
+      "meshCount": 41,
+      "triangles": 19100,
+      "finishGroups": {
+        "metal1": 23,
+        "material1": 6,
+        "material2": 6,
+        "metal2": 6
+      }
+    },
+    {
+      "id": "AR_16",
+      "type": "weapon",
+      "candidate": false,
+      "meshCount": 36,
+      "triangles": 15615,
+      "finishGroups": {
+        "metal2": 10,
+        "metal1": 19,
+        "material2": 1,
+        "material1": 6
+      }
+    },
+    {
+      "id": "Pistol_9",
+      "type": "weapon",
+      "candidate": false,
+      "meshCount": 55,
+      "triangles": 9250,
+      "finishGroups": {
+        "material1": 21,
+        "metal1": 29,
+        "metal2": 4,
+        "material2": 1
+      }
+    },
+    {
+      "id": "Shotgun_10",
+      "type": "weapon",
+      "candidate": false,
+      "meshCount": 58,
+      "triangles": 4660,
+      "finishGroups": {
+        "metal2": 4,
+        "metal1": 19,
+        "material1": 32,
+        "material2": 3
+      }
+    },
+    {
+      "id": "AR_43",
+      "type": "weapon",
+      "candidate": false,
+      "meshCount": 65,
+      "triangles": 7654,
+      "finishGroups": {
+        "metal2": 8,
+        "material2": 2,
+        "material1": 11,
+        "metal1": 44
+      }
+    },
+    {
+      "id": "AR_PistolGrip_3",
+      "type": "attachment",
+      "candidate": false,
+      "meshCount": 2,
+      "triangles": 846,
+      "finishGroups": {
+        "metal1": 1,
+        "material1": 1
+      }
+    },
+    {
+      "id": "AR_PistolGrip_5",
+      "type": "attachment",
+      "candidate": false,
+      "meshCount": 1,
+      "triangles": 346,
+      "finishGroups": {
+        "material1": 1
+      }
+    },
+    {
+      "id": "AK_PistolGrip_1",
+      "type": "attachment",
+      "candidate": false,
+      "meshCount": 5,
+      "triangles": 692,
+      "finishGroups": {
+        "material1": 3,
+        "metal1": 2
+      }
+    },
+    {
+      "id": "AK_PistolGrip_5",
+      "type": "attachment",
+      "candidate": false,
+      "meshCount": 3,
+      "triangles": 756,
+      "finishGroups": {
+        "material1": 2,
+        "metal1": 1
+      }
+    },
+    {
+      "id": "Foregrip_7",
+      "type": "attachment",
+      "candidate": false,
+      "meshCount": 9,
+      "triangles": 422,
+      "finishGroups": {
+        "material1": 3,
+        "metal1": 6
+      }
+    },
+    {
+      "id": "Foregrip_11",
+      "type": "attachment",
+      "candidate": false,
+      "meshCount": 3,
+      "triangles": 242,
+      "finishGroups": {
+        "metal1": 2,
+        "material1": 1
+      }
+    },
+    {
+      "id": "Foregrip_4",
+      "type": "attachment",
+      "candidate": false,
+      "meshCount": 26,
+      "triangles": 1544,
+      "finishGroups": {
+        "metal1": 21,
+        "material1": 5
+      }
+    },
+    {
+      "id": "Foregrip_21",
+      "type": "attachment",
+      "candidate": true,
+      "meshCount": 6,
+      "triangles": 512,
+      "finishGroups": {
+        "metal1": 5,
+        "material1": 1
+      },
+      "installationStatus": "limited_fit_available_AR_45_native_only"
+    },
+    {
+      "id": "MuzzleDevice_8",
+      "type": "attachment",
+      "candidate": false,
+      "meshCount": 4,
+      "triangles": 1924,
+      "finishGroups": {
+        "material2": 1,
+        "metal2": 3
+      }
+    },
+    {
+      "id": "MuzzleDevice_15",
+      "type": "attachment",
+      "candidate": false,
+      "meshCount": 1,
+      "triangles": 974,
+      "finishGroups": {
+        "metal1": 1
+      }
+    },
+    {
+      "id": "TacticalDevice_6",
+      "type": "attachment",
+      "candidate": false,
+      "meshCount": 19,
+      "triangles": 1296,
+      "finishGroups": {
+        "material1": 9,
+        "metal1": 8,
+        "protected_or_unassigned": 2
+      }
+    },
+    {
+      "id": "TacticalDevice_7",
+      "type": "attachment",
+      "candidate": true,
+      "meshCount": 17,
+      "triangles": 1784,
+      "finishGroups": {
+        "material1": 6,
+        "metal1": 9,
+        "protected_or_unassigned": 2
+      },
+      "installationStatus": "limited_fit_available_AR_45_native_only"
+    },
+    {
+      "id": "AR_Handguard_2",
+      "type": "attachment",
+      "candidate": false,
+      "meshCount": 11,
+      "triangles": 2370,
+      "finishGroups": {
+        "material1": 5,
+        "metal1": 6
+      }
+    },
+    {
+      "id": "AK_Handguard_4",
+      "type": "attachment",
+      "candidate": false,
+      "meshCount": 8,
+      "triangles": 7862,
+      "finishGroups": {
+        "material1": 2,
+        "metal1": 6
+      }
+    },
+    {
+      "id": "AK_Handguard_6",
+      "type": "attachment",
+      "candidate": false,
+      "meshCount": 2,
+      "triangles": 1556,
+      "finishGroups": {
+        "material1": 1,
+        "metal1": 1
+      }
+    },
+    {
+      "id": "Optic_Reflex_1",
+      "type": "attachment",
+      "candidate": false,
+      "meshCount": 9,
+      "triangles": 934,
+      "finishGroups": {
+        "material1": 2,
+        "protected_or_unassigned": 3,
+        "metal1": 4
+      }
+    },
+    {
+      "id": "Optic_Reflex_13",
+      "type": "attachment",
+      "candidate": false,
+      "meshCount": 5,
+      "triangles": 1336,
+      "finishGroups": {
+        "material1": 1,
+        "metal1": 1,
+        "protected_or_unassigned": 3
+      }
+    },
+    {
+      "id": "Optic_Reflex_6",
+      "type": "attachment",
+      "candidate": false,
+      "meshCount": 23,
+      "triangles": 1274,
+      "finishGroups": {
+        "metal1": 19,
+        "material1": 2,
+        "protected_or_unassigned": 2
+      }
+    },
+    {
+      "id": "Optic_Reflex_17",
+      "type": "attachment",
+      "candidate": true,
+      "meshCount": 20,
+      "triangles": 2508,
+      "finishGroups": {
+        "metal1": 8,
+        "material1": 9,
+        "protected_or_unassigned": 3
+      },
+      "installationStatus": "limited_fit_available_AR_45_native_only"
+    },
+    {
+      "id": "Optic_Scope_9",
+      "type": "attachment",
+      "candidate": true,
+      "meshCount": 44,
+      "triangles": 4260,
+      "finishGroups": {
+        "material1": 27,
+        "metal1": 14,
+        "protected_or_unassigned": 3
+      },
+      "installationStatus": "limited_fit_available_AR_45_native_only"
+    },
+    {
+      "id": "Stock_16",
+      "type": "attachment",
+      "candidate": false,
+      "meshCount": 10,
+      "triangles": 1556,
+      "finishGroups": {
+        "material1": 7,
+        "metal1": 3
+      }
+    },
+    {
+      "id": "Stock_11",
+      "type": "attachment",
+      "candidate": false,
+      "meshCount": 29,
+      "triangles": 2620,
+      "finishGroups": {
+        "metal1": 15,
+        "material1": 14
+      }
+    },
+    {
+      "id": "Stock_18",
+      "type": "attachment",
+      "candidate": true,
+      "meshCount": 13,
+      "triangles": 2428,
+      "finishGroups": {
+        "material1": 4,
+        "metal1": 9
+      },
+      "installationStatus": "limited_fit_available_AR_45_native_only"
+    },
+    {
+      "id": "Rail_Cover_Ribbed_4in",
+      "type": "attachment",
+      "candidate": false,
+      "meshCount": 3,
+      "triangles": 1732,
+      "finishGroups": {
+        "metal1": 2,
+        "material1": 1
+      }
+    },
+    {
+      "id": "AK_DustCover_Railed",
+      "type": "attachment",
+      "candidate": false,
+      "meshCount": 3,
+      "triangles": 1256,
+      "finishGroups": {
+        "material2": 1,
+        "metal2": 2
+      }
+    },
+    {
+      "id": "StockAdapter_2",
+      "type": "attachment",
+      "candidate": false,
+      "meshCount": 7,
+      "triangles": 1252,
+      "finishGroups": {
+        "metal1": 7
+      }
+    },
+    {
+      "id": "AK_Magazine_3",
+      "type": "attachment",
+      "candidate": false,
+      "meshCount": 8,
+      "triangles": 2504,
+      "finishGroups": {
+        "material1": 7,
+        "metal1": 1
+      }
+    },
+    {
+      "id": "Shotgun_MuzzleBrake_1",
+      "type": "attachment",
+      "candidate": false,
+      "meshCount": 2,
+      "triangles": 1448,
+      "finishGroups": {
+        "metal1": 2
+      }
+    },
+    {
+      "id": "CheekRest_Universal",
+      "type": "attachment",
+      "candidate": false,
+      "meshCount": 12,
+      "triangles": 1148,
+      "finishGroups": {
+        "material1": 9,
+        "metal1": 3
+      }
+    },
+    {
+      "id": "AR_Magazine_5",
+      "type": "attachment",
+      "candidate": false,
+      "meshCount": 3,
+      "triangles": 932,
+      "finishGroups": {
+        "material1": 1,
+        "metal1": 2
+      }
+    },
+    {
+      "id": "Rail_4in",
+      "type": "attachment",
+      "candidate": false,
+      "meshCount": 6,
+      "triangles": 440,
+      "finishGroups": {
+        "material1": 2,
+        "metal1": 4
+      }
+    },
+    {
+      "id": "Pistol_9_Optic_Mount_1",
+      "type": "attachment",
+      "candidate": false,
+      "meshCount": 2,
+      "triangles": 72,
+      "finishGroups": {
+        "metal1": 2
+      }
+    },
+    {
+      "id": "Pistol_9_Barrel_Threaded_1",
+      "type": "attachment",
+      "candidate": false,
+      "meshCount": 4,
+      "triangles": 1204,
+      "finishGroups": {
+        "material2": 1,
+        "metal2": 3
+      }
+    },
+    {
+      "id": "AR_45_Barrel_20in",
+      "type": "attachment",
+      "candidate": false,
+      "meshCount": 4,
+      "triangles": 1862,
+      "finishGroups": {
+        "metal1": 4
+      }
+    },
+    {
+      "id": "MuzzleDevice_16",
+      "type": "attachment",
+      "candidate": false,
+      "meshCount": 3,
+      "triangles": 1160,
+      "finishGroups": {
+        "metal2": 2,
+        "material2": 1
+      }
+    },
+    {
+      "id": "MuzzleDevice_23",
+      "type": "attachment",
+      "candidate": false,
+      "meshCount": 3,
+      "triangles": 1240,
+      "finishGroups": {
+        "material1": 1,
+        "metal1": 2
+      }
+    },
+    {
+      "id": "Ammo_556x45_01_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "5.56 x 45 mm",
+      "meshCount": 2,
+      "triangles": 568,
+      "prefab": "Prefabs/Ammunition/Ammo_556x45_01_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_556x45_02_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "5.56 x 45 mm",
+      "meshCount": 2,
+      "triangles": 616,
+      "prefab": "Prefabs/Ammunition/Ammo_556x45_02_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_556x45_01_Case",
+      "type": "ammunition",
+      "state": "case",
+      "caliber": "5.56 x 45 mm",
+      "meshCount": 1,
+      "triangles": 380,
+      "prefab": "Prefabs/Ammunition/Ammo_556x45_01_Case.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_556x45_01_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": "5.56 x 45 mm",
+      "meshCount": 1,
+      "triangles": 188,
+      "prefab": "Prefabs/Ammunition/Ammo_556x45_01_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_556x45_02_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": "5.56 x 45 mm",
+      "meshCount": 1,
+      "triangles": 236,
+      "prefab": "Prefabs/Ammunition/Ammo_556x45_02_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_556x45_03_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "5.56 x 45 mm",
+      "meshCount": 2,
+      "triangles": 568,
+      "prefab": "Prefabs/Ammunition/Ammo_556x45_03_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_556x45_03_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": "5.56 x 45 mm",
+      "meshCount": 1,
+      "triangles": 188,
+      "prefab": "Prefabs/Ammunition/Ammo_556x45_03_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_556x45_04_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "5.56 x 45 mm",
+      "meshCount": 2,
+      "triangles": 568,
+      "prefab": "Prefabs/Ammunition/Ammo_556x45_04_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_556x45_04_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": "5.56 x 45 mm",
+      "meshCount": 1,
+      "triangles": 188,
+      "prefab": "Prefabs/Ammunition/Ammo_556x45_04_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_556x45_05_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "5.56 x 45 mm",
+      "meshCount": 2,
+      "triangles": 568,
+      "prefab": "Prefabs/Ammunition/Ammo_556x45_05_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_556x45_05_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": "5.56 x 45 mm",
+      "meshCount": 1,
+      "triangles": 188,
+      "prefab": "Prefabs/Ammunition/Ammo_556x45_05_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_556x45_06_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "5.56 x 45 mm",
+      "meshCount": 2,
+      "triangles": 568,
+      "prefab": "Prefabs/Ammunition/Ammo_556x45_06_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_556x45_06_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": "5.56 x 45 mm",
+      "meshCount": 1,
+      "triangles": 188,
+      "prefab": "Prefabs/Ammunition/Ammo_556x45_06_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_556x45_07_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "5.56 x 45 mm",
+      "meshCount": 2,
+      "triangles": 616,
+      "prefab": "Prefabs/Ammunition/Ammo_556x45_07_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_556x45_07_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": "5.56 x 45 mm",
+      "meshCount": 1,
+      "triangles": 236,
+      "prefab": "Prefabs/Ammunition/Ammo_556x45_07_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_556x45_08_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "5.56 x 45 mm",
+      "meshCount": 2,
+      "triangles": 568,
+      "prefab": "Prefabs/Ammunition/Ammo_556x45_08_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_556x45_08_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": "5.56 x 45 mm",
+      "meshCount": 1,
+      "triangles": 188,
+      "prefab": "Prefabs/Ammunition/Ammo_556x45_08_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_556x45_09_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "5.56 x 45 mm",
+      "meshCount": 2,
+      "triangles": 616,
+      "prefab": "Prefabs/Ammunition/Ammo_556x45_09_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_556x45_09_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": "5.56 x 45 mm",
+      "meshCount": 1,
+      "triangles": 236,
+      "prefab": "Prefabs/Ammunition/Ammo_556x45_09_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_556x45_10_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "5.56 x 45 mm",
+      "meshCount": 2,
+      "triangles": 568,
+      "prefab": "Prefabs/Ammunition/Ammo_556x45_10_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_556x45_10_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": "5.56 x 45 mm",
+      "meshCount": 1,
+      "triangles": 188,
+      "prefab": "Prefabs/Ammunition/Ammo_556x45_10_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_556x45_11_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "5.56 x 45 mm",
+      "meshCount": 2,
+      "triangles": 568,
+      "prefab": "Prefabs/Ammunition/Ammo_556x45_11_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_556x45_11_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": "5.56 x 45 mm",
+      "meshCount": 1,
+      "triangles": 188,
+      "prefab": "Prefabs/Ammunition/Ammo_556x45_11_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_556x45_12_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "5.56 x 45 mm",
+      "meshCount": 2,
+      "triangles": 568,
+      "prefab": "Prefabs/Ammunition/Ammo_556x45_12_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_556x45_12_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": "5.56 x 45 mm",
+      "meshCount": 1,
+      "triangles": 188,
+      "prefab": "Prefabs/Ammunition/Ammo_556x45_12_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_556x45_13_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "5.56 x 45 mm",
+      "meshCount": 2,
+      "triangles": 568,
+      "prefab": "Prefabs/Ammunition/Ammo_556x45_13_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_556x45_13_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": "5.56 x 45 mm",
+      "meshCount": 1,
+      "triangles": 188,
+      "prefab": "Prefabs/Ammunition/Ammo_556x45_13_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_762x39_01_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "7.62 x 39 mm",
+      "meshCount": 2,
+      "triangles": 760,
+      "prefab": "Prefabs/Ammunition/Ammo_762x39_01_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_762x39_01_Case",
+      "type": "ammunition",
+      "state": "case",
+      "caliber": "7.62 x 39 mm",
+      "meshCount": 1,
+      "triangles": 476,
+      "prefab": "Prefabs/Ammunition/Ammo_762x39_01_Case.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_762x39_01_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": "7.62 x 39 mm",
+      "meshCount": 1,
+      "triangles": 284,
+      "prefab": "Prefabs/Ammunition/Ammo_762x39_01_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_762x39_02_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "7.62 x 39 mm",
+      "meshCount": 2,
+      "triangles": 760,
+      "prefab": "Prefabs/Ammunition/Ammo_762x39_02_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_762x39_02_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": "7.62 x 39 mm",
+      "meshCount": 1,
+      "triangles": 284,
+      "prefab": "Prefabs/Ammunition/Ammo_762x39_02_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_762x39_03_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "7.62 x 39 mm",
+      "meshCount": 2,
+      "triangles": 760,
+      "prefab": "Prefabs/Ammunition/Ammo_762x39_03_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_762x39_03_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": "7.62 x 39 mm",
+      "meshCount": 1,
+      "triangles": 284,
+      "prefab": "Prefabs/Ammunition/Ammo_762x39_03_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_762x39_04_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "7.62 x 39 mm",
+      "meshCount": 2,
+      "triangles": 568,
+      "prefab": "Prefabs/Ammunition/Ammo_762x39_04_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_762x39_04_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": "7.62 x 39 mm",
+      "meshCount": 1,
+      "triangles": 188,
+      "prefab": "Prefabs/Ammunition/Ammo_762x39_04_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_762x39_05_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "7.62 x 39 mm",
+      "meshCount": 2,
+      "triangles": 760,
+      "prefab": "Prefabs/Ammunition/Ammo_762x39_05_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_762x39_05_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": "7.62 x 39 mm",
+      "meshCount": 1,
+      "triangles": 284,
+      "prefab": "Prefabs/Ammunition/Ammo_762x39_05_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_762x39_06_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "7.62 x 39 mm",
+      "meshCount": 2,
+      "triangles": 616,
+      "prefab": "Prefabs/Ammunition/Ammo_762x39_06_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_762x39_06_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": "7.62 x 39 mm",
+      "meshCount": 1,
+      "triangles": 236,
+      "prefab": "Prefabs/Ammunition/Ammo_762x39_06_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_762x39_07_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "7.62 x 39 mm",
+      "meshCount": 2,
+      "triangles": 568,
+      "prefab": "Prefabs/Ammunition/Ammo_762x39_07_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_762x39_07_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": "7.62 x 39 mm",
+      "meshCount": 1,
+      "triangles": 188,
+      "prefab": "Prefabs/Ammunition/Ammo_762x39_07_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_762x39_08_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "7.62 x 39 mm",
+      "meshCount": 2,
+      "triangles": 760,
+      "prefab": "Prefabs/Ammunition/Ammo_762x39_08_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_762x39_08_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": "7.62 x 39 mm",
+      "meshCount": 1,
+      "triangles": 284,
+      "prefab": "Prefabs/Ammunition/Ammo_762x39_08_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_762x39_09_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "7.62 x 39 mm",
+      "meshCount": 2,
+      "triangles": 520,
+      "prefab": "Prefabs/Ammunition/Ammo_762x39_09_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_762x39_09_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": "7.62 x 39 mm",
+      "meshCount": 1,
+      "triangles": 140,
+      "prefab": "Prefabs/Ammunition/Ammo_762x39_09_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_762x39_10_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "7.62 x 39 mm",
+      "meshCount": 2,
+      "triangles": 568,
+      "prefab": "Prefabs/Ammunition/Ammo_762x39_10_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_762x39_10_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": "7.62 x 39 mm",
+      "meshCount": 1,
+      "triangles": 188,
+      "prefab": "Prefabs/Ammunition/Ammo_762x39_10_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_45acp_01_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": ".45 ACP",
+      "meshCount": 2,
+      "triangles": 544,
+      "prefab": "Prefabs/Ammunition/Ammo_45acp_01_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_45acp_01_Case",
+      "type": "ammunition",
+      "state": "case",
+      "caliber": ".45 ACP",
+      "meshCount": 1,
+      "triangles": 380,
+      "prefab": "Prefabs/Ammunition/Ammo_45acp_01_Case.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_45acp_01_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": ".45 ACP",
+      "meshCount": 1,
+      "triangles": 164,
+      "prefab": "Prefabs/Ammunition/Ammo_45acp_01_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_45acp_02_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": ".45 ACP",
+      "meshCount": 2,
+      "triangles": 568,
+      "prefab": "Prefabs/Ammunition/Ammo_45acp_02_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_45acp_02_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": ".45 ACP",
+      "meshCount": 1,
+      "triangles": 188,
+      "prefab": "Prefabs/Ammunition/Ammo_45acp_02_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_45acp_03_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": ".45 ACP",
+      "meshCount": 2,
+      "triangles": 568,
+      "prefab": "Prefabs/Ammunition/Ammo_45acp_03_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_45acp_03_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": ".45 ACP",
+      "meshCount": 1,
+      "triangles": 188,
+      "prefab": "Prefabs/Ammunition/Ammo_45acp_03_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_45acp_02_Case",
+      "type": "ammunition",
+      "state": "case",
+      "caliber": ".45 ACP",
+      "meshCount": 1,
+      "triangles": 380,
+      "prefab": "Prefabs/Ammunition/Ammo_45acp_02_Case.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_45acp_04_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": ".45 ACP",
+      "meshCount": 2,
+      "triangles": 616,
+      "prefab": "Prefabs/Ammunition/Ammo_45acp_04_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_45acp_04_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": ".45 ACP",
+      "meshCount": 1,
+      "triangles": 236,
+      "prefab": "Prefabs/Ammunition/Ammo_45acp_04_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_45acp_05_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": ".45 ACP",
+      "meshCount": 2,
+      "triangles": 568,
+      "prefab": "Prefabs/Ammunition/Ammo_45acp_05_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_45acp_05_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": ".45 ACP",
+      "meshCount": 1,
+      "triangles": 188,
+      "prefab": "Prefabs/Ammunition/Ammo_45acp_05_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_45acp_03_Case",
+      "type": "ammunition",
+      "state": "case",
+      "caliber": ".45 ACP",
+      "meshCount": 1,
+      "triangles": 380,
+      "prefab": "Prefabs/Ammunition/Ammo_45acp_03_Case.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_45acp_06_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": ".45 ACP",
+      "meshCount": 2,
+      "triangles": 568,
+      "prefab": "Prefabs/Ammunition/Ammo_45acp_06_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_45acp_06_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": ".45 ACP",
+      "meshCount": 1,
+      "triangles": 188,
+      "prefab": "Prefabs/Ammunition/Ammo_45acp_06_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_45acp_07_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": ".45 ACP",
+      "meshCount": 2,
+      "triangles": 568,
+      "prefab": "Prefabs/Ammunition/Ammo_45acp_07_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_45acp_07_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": ".45 ACP",
+      "meshCount": 1,
+      "triangles": 188,
+      "prefab": "Prefabs/Ammunition/Ammo_45acp_07_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_45acp_08_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": ".45 ACP",
+      "meshCount": 2,
+      "triangles": 568,
+      "prefab": "Prefabs/Ammunition/Ammo_45acp_08_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_45acp_08_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": ".45 ACP",
+      "meshCount": 1,
+      "triangles": 188,
+      "prefab": "Prefabs/Ammunition/Ammo_45acp_08_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_45acp_09_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": ".45 ACP",
+      "meshCount": 2,
+      "triangles": 568,
+      "prefab": "Prefabs/Ammunition/Ammo_45acp_09_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_45acp_09_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": ".45 ACP",
+      "meshCount": 1,
+      "triangles": 188,
+      "prefab": "Prefabs/Ammunition/Ammo_45acp_09_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_12g_01_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "12 Gauge",
+      "meshCount": 2,
+      "triangles": 356,
+      "prefab": "Prefabs/Ammunition/Ammo_12g_01_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_12g_02_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "12 Gauge",
+      "meshCount": 2,
+      "triangles": 400,
+      "prefab": "Prefabs/Ammunition/Ammo_12g_02_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_12g_01_Case",
+      "type": "ammunition",
+      "state": "case",
+      "caliber": "12 Gauge",
+      "meshCount": 1,
+      "triangles": 284,
+      "prefab": "Prefabs/Ammunition/Ammo_12g_01_Case.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_12g_02_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": "12 Gauge",
+      "meshCount": 1,
+      "triangles": 116,
+      "prefab": "Prefabs/Ammunition/Ammo_12g_02_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_12g_03_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "12 Gauge",
+      "meshCount": 2,
+      "triangles": 356,
+      "prefab": "Prefabs/Ammunition/Ammo_12g_03_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_12g_04_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "12 Gauge",
+      "meshCount": 2,
+      "triangles": 356,
+      "prefab": "Prefabs/Ammunition/Ammo_12g_04_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_12g_05_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "12 Gauge",
+      "meshCount": 2,
+      "triangles": 356,
+      "prefab": "Prefabs/Ammunition/Ammo_12g_05_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_12g_06_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "12 Gauge",
+      "meshCount": 2,
+      "triangles": 356,
+      "prefab": "Prefabs/Ammunition/Ammo_12g_06_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_12g_07_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "12 Gauge",
+      "meshCount": 2,
+      "triangles": 448,
+      "prefab": "Prefabs/Ammunition/Ammo_12g_07_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_12g_07_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": "12 Gauge",
+      "meshCount": 1,
+      "triangles": 164,
+      "prefab": "Prefabs/Ammunition/Ammo_12g_07_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_12g_08_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "12 Gauge",
+      "meshCount": 2,
+      "triangles": 424,
+      "prefab": "Prefabs/Ammunition/Ammo_12g_08_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_12g_08_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": "12 Gauge",
+      "meshCount": 1,
+      "triangles": 140,
+      "prefab": "Prefabs/Ammunition/Ammo_12g_08_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_12g_09_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "12 Gauge",
+      "meshCount": 2,
+      "triangles": 400,
+      "prefab": "Prefabs/Ammunition/Ammo_12g_09_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_12g_09_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": "12 Gauge",
+      "meshCount": 1,
+      "triangles": 116,
+      "prefab": "Prefabs/Ammunition/Ammo_12g_09_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_12g_10_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "12 Gauge",
+      "meshCount": 2,
+      "triangles": 472,
+      "prefab": "Prefabs/Ammunition/Ammo_12g_10_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_12g_10_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": "12 Gauge",
+      "meshCount": 1,
+      "triangles": 188,
+      "prefab": "Prefabs/Ammunition/Ammo_12g_10_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_12g_03_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": "12 Gauge",
+      "meshCount": 1,
+      "triangles": 164,
+      "prefab": "Prefabs/Ammunition/Ammo_12g_03_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_12g_11_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "12 Gauge",
+      "meshCount": 2,
+      "triangles": 356,
+      "prefab": "Prefabs/Ammunition/Ammo_12g_11_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_12g_12_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "12 Gauge",
+      "meshCount": 2,
+      "triangles": 424,
+      "prefab": "Prefabs/Ammunition/Ammo_12g_12_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_12g_12_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": "12 Gauge",
+      "meshCount": 1,
+      "triangles": 140,
+      "prefab": "Prefabs/Ammunition/Ammo_12g_12_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_12g_13_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "12 Gauge",
+      "meshCount": 2,
+      "triangles": 400,
+      "prefab": "Prefabs/Ammunition/Ammo_12g_13_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_12g_13_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": "12 Gauge",
+      "meshCount": 1,
+      "triangles": 116,
+      "prefab": "Prefabs/Ammunition/Ammo_12g_13_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_12g_14_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "12 Gauge",
+      "meshCount": 2,
+      "triangles": 448,
+      "prefab": "Prefabs/Ammunition/Ammo_12g_14_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_12g_14_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": "12 Gauge",
+      "meshCount": 1,
+      "triangles": 164,
+      "prefab": "Prefabs/Ammunition/Ammo_12g_14_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_12g_15_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "12 Gauge",
+      "meshCount": 2,
+      "triangles": 400,
+      "prefab": "Prefabs/Ammunition/Ammo_12g_15_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_12g_15_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": "12 Gauge",
+      "meshCount": 1,
+      "triangles": 116,
+      "prefab": "Prefabs/Ammunition/Ammo_12g_15_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_12g_16_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "12 Gauge",
+      "meshCount": 2,
+      "triangles": 400,
+      "prefab": "Prefabs/Ammunition/Ammo_12g_16_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_12g_16_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": "12 Gauge",
+      "meshCount": 1,
+      "triangles": 116,
+      "prefab": "Prefabs/Ammunition/Ammo_12g_16_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_12g_17_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "12 Gauge",
+      "meshCount": 2,
+      "triangles": 424,
+      "prefab": "Prefabs/Ammunition/Ammo_12g_17_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_12g_17_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": "12 Gauge",
+      "meshCount": 1,
+      "triangles": 140,
+      "prefab": "Prefabs/Ammunition/Ammo_12g_17_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_12g_18_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "12 Gauge",
+      "meshCount": 2,
+      "triangles": 424,
+      "prefab": "Prefabs/Ammunition/Ammo_12g_18_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_12g_18_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": "12 Gauge",
+      "meshCount": 1,
+      "triangles": 140,
+      "prefab": "Prefabs/Ammunition/Ammo_12g_18_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_12g_19_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "12 Gauge",
+      "meshCount": 2,
+      "triangles": 356,
+      "prefab": "Prefabs/Ammunition/Ammo_12g_19_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_12g_20_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "12 Gauge",
+      "meshCount": 2,
+      "triangles": 1000,
+      "prefab": "Prefabs/Ammunition/Ammo_12g_20_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_12g_20_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": "12 Gauge",
+      "meshCount": 1,
+      "triangles": 140,
+      "prefab": "Prefabs/Ammunition/Ammo_12g_20_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_12g_21_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "12 Gauge",
+      "meshCount": 2,
+      "triangles": 1000,
+      "prefab": "Prefabs/Ammunition/Ammo_12g_21_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_12g_21_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": "12 Gauge",
+      "meshCount": 1,
+      "triangles": 140,
+      "prefab": "Prefabs/Ammunition/Ammo_12g_21_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_12g_22_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "12 Gauge",
+      "meshCount": 2,
+      "triangles": 976,
+      "prefab": "Prefabs/Ammunition/Ammo_12g_22_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_12g_22_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": "12 Gauge",
+      "meshCount": 1,
+      "triangles": 116,
+      "prefab": "Prefabs/Ammunition/Ammo_12g_22_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_12g_23_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "12 Gauge",
+      "meshCount": 2,
+      "triangles": 424,
+      "prefab": "Prefabs/Ammunition/Ammo_12g_23_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_12g_23_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": "12 Gauge",
+      "meshCount": 1,
+      "triangles": 140,
+      "prefab": "Prefabs/Ammunition/Ammo_12g_23_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_30_06_01_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "7.62 x 63 mm",
+      "meshCount": 2,
+      "triangles": 568,
+      "prefab": "Prefabs/Ammunition/Ammo_30_06_01_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_30_06_01_Case",
+      "type": "ammunition",
+      "state": "case",
+      "caliber": "7.62 x 63 mm",
+      "meshCount": 1,
+      "triangles": 380,
+      "prefab": "Prefabs/Ammunition/Ammo_30_06_01_Case.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_30_06_01_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": "7.62 x 63 mm",
+      "meshCount": 1,
+      "triangles": 188,
+      "prefab": "Prefabs/Ammunition/Ammo_30_06_01_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_30_06_02_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "7.62 x 63 mm",
+      "meshCount": 2,
+      "triangles": 568,
+      "prefab": "Prefabs/Ammunition/Ammo_30_06_02_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_30_06_02_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": "7.62 x 63 mm",
+      "meshCount": 1,
+      "triangles": 188,
+      "prefab": "Prefabs/Ammunition/Ammo_30_06_02_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_30_06_03_Full",
+      "type": "ammunition",
+      "state": "full",
+      "caliber": "7.62 x 63 mm",
+      "meshCount": 2,
+      "triangles": 844,
+      "prefab": "Prefabs/Ammunition/Ammo_30_06_03_Full.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "Ammo_30_06_03_Projectile",
+      "type": "ammunition",
+      "state": "projectile",
+      "caliber": "7.62 x 63 mm",
+      "meshCount": 1,
+      "triangles": 188,
+      "prefab": "Prefabs/Ammunition/Ammo_30_06_03_Projectile.prefab",
+      "finishGroups": {}
+    },
+    {
+      "id": "AmmoClip_1",
+      "type": "ammunition_accessory",
+      "state": "empty",
+      "caliber": "7.62 x 63 mm",
+      "meshCount": 3,
+      "triangles": 964,
+      "prefab": "Prefabs/Ammunition/AmmoClip_1.prefab",
+      "finishGroups": {
+        "material1": 1,
+        "metal1": 2,
+        "material2": 0,
+        "metal2": 0
+      }
+    }
+  ],
+  "configurations": [
+    {
+      "weaponId": "AR_45",
+      "mode": "bare",
+      "triangles": 19100,
+      "parts": {}
+    },
+    {
+      "weaponId": "AR_45",
+      "mode": "full",
+      "triangles": 18560,
+      "parts": {
+        "barrel": {
+          "assetId": "AR_45_Barrel_20in"
+        },
+        "handguard": {
+          "assetId": "AR_Handguard_2"
+        },
+        "pistol_grip": {
+          "assetId": "AR_PistolGrip_3"
+        },
+        "stock": {
+          "assetId": "Stock_16"
+        },
+        "magazine": {
+          "assetId": "AR_Magazine_5"
+        },
+        "muzzle": {
+          "assetId": "MuzzleDevice_8",
+          "adjustment": [
+            0,
+            -16.1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "rail_bottom": {
+          "assetId": "Rail_4in"
+        },
+        "foregrip": {
+          "assetId": "Foregrip_7"
+        },
+        "optic": {
+          "assetId": "Optic_Reflex_1"
+        },
+        "rail_right": {
+          "assetId": "Rail_4in"
+        },
+        "rail_right_laser": {
+          "assetId": "TacticalDevice_6",
+          "adjustment": [
+            0,
+            0,
+            -0.7,
+            0,
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "weaponId": "AR_16",
+      "mode": "bare",
+      "triangles": 15615,
+      "parts": {}
+    },
+    {
+      "weaponId": "AR_16",
+      "mode": "full",
+      "triangles": 24698,
+      "parts": {
+        "handguard": {
+          "assetId": "AK_Handguard_4"
+        },
+        "pistol_grip": {
+          "assetId": "AK_PistolGrip_5"
+        },
+        "stock": {
+          "assetId": "Stock_11"
+        },
+        "magazine": {
+          "assetId": "AK_Magazine_3"
+        },
+        "muzzle": {
+          "assetId": "MuzzleDevice_15"
+        },
+        "dust_cover": {
+          "assetId": "AK_DustCover_Railed"
+        },
+        "AK_DustCover_Railed_optic": {
+          "assetId": "Optic_Reflex_6"
+        },
+        "foregrip": {
+          "assetId": "Foregrip_11"
+        },
+        "laser_left": {
+          "assetId": "TacticalDevice_6"
+        }
+      }
+    },
+    {
+      "weaponId": "Pistol_9",
+      "mode": "bare",
+      "triangles": 9250,
+      "parts": {}
+    },
+    {
+      "weaponId": "Pistol_9",
+      "mode": "full",
+      "triangles": 11782,
+      "parts": {
+        "barrel": {
+          "assetId": "Pistol_9_Barrel_Threaded_1"
+        },
+        "Pistol_9_threaded_muzzle": {
+          "assetId": "MuzzleDevice_23"
+        },
+        "optic": {
+          "assetId": "Pistol_9_Optic_Mount_1"
+        },
+        "pistol_micro_optic": {
+          "assetId": "Optic_Reflex_13"
+        }
+      }
+    },
+    {
+      "weaponId": "Shotgun_10",
+      "mode": "bare",
+      "triangles": 4660,
+      "parts": {}
+    },
+    {
+      "weaponId": "Shotgun_10",
+      "mode": "full",
+      "triangles": 8610,
+      "parts": {
+        "muzzle": {
+          "assetId": "Shotgun_MuzzleBrake_1"
+        },
+        "rail_bottom": {
+          "assetId": "Rail_4in"
+        },
+        "foregrip": {
+          "assetId": "Foregrip_11"
+        },
+        "rail_left": {
+          "assetId": "Rail_4in"
+        },
+        "rail_left_laser": {
+          "assetId": "TacticalDevice_6"
+        }
+      }
+    },
+    {
+      "weaponId": "AR_43",
+      "mode": "bare",
+      "triangles": 7654,
+      "parts": {}
+    },
+    {
+      "weaponId": "AR_43",
+      "mode": "full",
+      "triangles": 11596,
+      "parts": {
+        "cheekrest": {
+          "assetId": "CheekRest_Universal"
+        },
+        "muzzle": {
+          "assetId": "MuzzleDevice_15"
+        },
+        "rail_left": {
+          "assetId": "Rail_4in"
+        },
+        "rail_left_laser": {
+          "assetId": "TacticalDevice_6"
+        }
+      }
+    }
+  ],
+  "additionalFitPrefabs": 5,
+  "totalPrefabs": 192,
+  "ammunitionStates": 135,
+  "fullCartridgeVariants": 67,
+  "projectiles": 61,
+  "cases": 7,
+  "ammunitionPrefabs": 135,
+  "ammunitionNote": "67 cartridge appearances, 61 independent projectiles and 7 case states, including 9 original fictional appearances. Static props without loading or ballistic behavior.",
+  "ammunitionAccessories": 1,
+  "camouflage": {
+    "patterns": 20,
+    "individualResolution": [
+      1024,
+      1024
+    ],
+    "atlasResolution": [
+      4096,
+      4096
+    ],
+    "atlasCount": 1,
+    "baseColorOnly": true,
+    "aiGeneratedPatterns": true,
+    "seamlessRepeatVerified": false,
+    "ids": [
+      "Texture_18",
+      "Texture_19",
+      "Texture_20",
+      "Texture_21",
+      "Texture_22",
+      "Texture_23",
+      "Texture_24",
+      "Texture_25",
+      "Texture_26",
+      "Texture_27",
+      "Texture_28",
+      "Texture_29",
+      "Texture_30",
+      "Texture_31",
+      "Texture_32",
+      "Texture_33",
+      "Texture_34",
+      "Texture_35",
+      "Texture_36",
+      "Texture_37"
+    ]
+  },
+  "ammunitionAppearanceRevision": {
+    "date": "2026-10-14",
+    "revision": "Appearance_03",
+    "updatedStates": 32,
+    "appearanceVariants": 26,
+    "unchangedStates": 85,
+    "ammunitionStateCount": 117,
+    "existingIdentifiersRetained": true,
+    "fourCrownStates": [
+      "Ammo_45acp_03_Full",
+      "Ammo_45acp_03_Projectile",
+      "Ammo_12g_10_Full",
+      "Ammo_12g_10_Projectile"
+    ],
+    "fourCrownFormsPreserved": true,
+    "scope": "Photograph-referenced exterior colors and mouth/primer seal bands; previous four-crown forms retained."
+  },
+  "originalAmmunition": {
+    "revision": "Original_01",
+    "date": "2026-10-15",
+    "fullCartridgeVariants": 9,
+    "independentProjectiles": 9,
+    "modelStates": 18,
+    "families": [
+      "45acp",
+      "556x45",
+      "762x39"
+    ],
+    "prefabFolder": "Prefabs/Ammunition/Original",
+    "scope": "Original fictional exterior variants for the calibers shown in this pack gallery. Static visual props, no automatic loading or ballistic simulation.",
+    "items": [
+      {
+        "id": "Ammo_762x39_Original_01_Full",
+        "family": "762x39",
+        "caliber": "7.62×39",
+        "variantIndex": 1,
+        "state": "full",
+        "folder": "762x39/Ammo_762x39_Original_01_Full",
+        "triangles": 712,
+        "meshes": 2,
+        "finish": "olive_silver"
+      },
+      {
+        "id": "Ammo_762x39_Original_01_Projectile",
+        "family": "762x39",
+        "caliber": "7.62×39",
+        "variantIndex": 1,
+        "state": "projectile",
+        "folder": "762x39/Ammo_762x39_Original_01_Projectile",
+        "triangles": 236,
+        "meshes": 1,
+        "finish": "olive_silver"
+      },
+      {
+        "id": "Ammo_762x39_Original_02_Full",
+        "family": "762x39",
+        "caliber": "7.62×39",
+        "variantIndex": 2,
+        "state": "full",
+        "folder": "762x39/Ammo_762x39_Original_02_Full",
+        "triangles": 712,
+        "meshes": 2,
+        "finish": "copper_silver"
+      },
+      {
+        "id": "Ammo_762x39_Original_02_Projectile",
+        "family": "762x39",
+        "caliber": "7.62×39",
+        "variantIndex": 2,
+        "state": "projectile",
+        "folder": "762x39/Ammo_762x39_Original_02_Projectile",
+        "triangles": 236,
+        "meshes": 1,
+        "finish": "copper_silver"
+      },
+      {
+        "id": "Ammo_762x39_Original_03_Full",
+        "family": "762x39",
+        "caliber": "7.62×39",
+        "variantIndex": 3,
+        "state": "full",
+        "folder": "762x39/Ammo_762x39_Original_03_Full",
+        "triangles": 664,
+        "meshes": 2,
+        "finish": "black_brass"
+      },
+      {
+        "id": "Ammo_762x39_Original_03_Projectile",
+        "family": "762x39",
+        "caliber": "7.62×39",
+        "variantIndex": 3,
+        "state": "projectile",
+        "folder": "762x39/Ammo_762x39_Original_03_Projectile",
+        "triangles": 188,
+        "meshes": 1,
+        "finish": "black_brass"
+      },
+      {
+        "id": "Ammo_556x45_Original_01_Full",
+        "family": "556x45",
+        "caliber": "5.56×45",
+        "variantIndex": 1,
+        "state": "full",
+        "folder": "556x45/Ammo_556x45_Original_01_Full",
+        "triangles": 616,
+        "meshes": 2,
+        "finish": "silver_cyan"
+      },
+      {
+        "id": "Ammo_556x45_Original_01_Projectile",
+        "family": "556x45",
+        "caliber": "5.56×45",
+        "variantIndex": 1,
+        "state": "projectile",
+        "folder": "556x45/Ammo_556x45_Original_01_Projectile",
+        "triangles": 236,
+        "meshes": 1,
+        "finish": "silver_cyan"
+      },
+      {
+        "id": "Ammo_556x45_Original_02_Full",
+        "family": "556x45",
+        "caliber": "5.56×45",
+        "variantIndex": 2,
+        "state": "full",
+        "folder": "556x45/Ammo_556x45_Original_02_Full",
+        "triangles": 616,
+        "meshes": 2,
+        "finish": "slate_gold"
+      },
+      {
+        "id": "Ammo_556x45_Original_02_Projectile",
+        "family": "556x45",
+        "caliber": "5.56×45",
+        "variantIndex": 2,
+        "state": "projectile",
+        "folder": "556x45/Ammo_556x45_Original_02_Projectile",
+        "triangles": 236,
+        "meshes": 1,
+        "finish": "slate_gold"
+      },
+      {
+        "id": "Ammo_556x45_Original_03_Full",
+        "family": "556x45",
+        "caliber": "5.56×45",
+        "variantIndex": 3,
+        "state": "full",
+        "folder": "556x45/Ammo_556x45_Original_03_Full",
+        "triangles": 552,
+        "meshes": 2,
+        "finish": "forest_bronze"
+      },
+      {
+        "id": "Ammo_556x45_Original_03_Projectile",
+        "family": "556x45",
+        "caliber": "5.56×45",
+        "variantIndex": 3,
+        "state": "projectile",
+        "folder": "556x45/Ammo_556x45_Original_03_Projectile",
+        "triangles": 172,
+        "meshes": 1,
+        "finish": "forest_bronze"
+      },
+      {
+        "id": "Ammo_556x45_Original_04_Full",
+        "family": "556x45",
+        "caliber": "5.56×45",
+        "variantIndex": 4,
+        "state": "full",
+        "folder": "556x45/Ammo_556x45_Original_04_Full",
+        "triangles": 568,
+        "meshes": 2,
+        "finish": "oxide_nickel"
+      },
+      {
+        "id": "Ammo_556x45_Original_04_Projectile",
+        "family": "556x45",
+        "caliber": "5.56×45",
+        "variantIndex": 4,
+        "state": "projectile",
+        "folder": "556x45/Ammo_556x45_Original_04_Projectile",
+        "triangles": 188,
+        "meshes": 1,
+        "finish": "oxide_nickel"
+      },
+      {
+        "id": "Ammo_45acp_Original_01_Full",
+        "family": "45acp",
+        "caliber": ".45 ACP",
+        "variantIndex": 1,
+        "state": "full",
+        "folder": "45acp/Ammo_45acp_Original_01_Full",
+        "triangles": 616,
+        "meshes": 2,
+        "finish": "charcoal_ivory"
+      },
+      {
+        "id": "Ammo_45acp_Original_01_Projectile",
+        "family": "45acp",
+        "caliber": ".45 ACP",
+        "variantIndex": 1,
+        "state": "projectile",
+        "folder": "45acp/Ammo_45acp_Original_01_Projectile",
+        "triangles": 236,
+        "meshes": 1,
+        "finish": "charcoal_ivory"
+      },
+      {
+        "id": "Ammo_45acp_Original_02_Full",
+        "family": "45acp",
+        "caliber": ".45 ACP",
+        "variantIndex": 2,
+        "state": "full",
+        "folder": "45acp/Ammo_45acp_Original_02_Full",
+        "triangles": 568,
+        "meshes": 2,
+        "finish": "copper_silver"
+      },
+      {
+        "id": "Ammo_45acp_Original_02_Projectile",
+        "family": "45acp",
+        "caliber": ".45 ACP",
+        "variantIndex": 2,
+        "state": "projectile",
+        "folder": "45acp/Ammo_45acp_Original_02_Projectile",
+        "triangles": 188,
+        "meshes": 1,
+        "finish": "copper_silver"
+      }
+    ]
+  },
+  "sourceArchives": {
+    "OriginalAmmunition_source.zip": {
+      "members": 77,
+      "bytes": 2786568,
+      "sha256": "d483e780e52e26f5ee78eecfbc1d3948b43505ea2f9808dbfb9e1cec984ed0df"
+    }
+  }
+}

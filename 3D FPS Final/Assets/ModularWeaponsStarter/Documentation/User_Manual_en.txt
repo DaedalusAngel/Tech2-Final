@@ -1,0 +1,63 @@
+LOW POLY MODULAR WEAPON BUNDLE - STARTER PACK
+User Manual
+KK Models | 1.0.0
+
+1. Package contents
+5 weapons, 36 attachments, 117 ammunition appearance/state entries and one independent empty clip. Unity includes 174 prefabs: 159 native assets, 5 configured weapons, 5 switchable assemblies and 5 additional fit examples. There are 2 demo scenes, 622 URP materials and 152 PNG image files. File formats and shared geometry variants are not additional unique designs.
+20 optional camouflage patterns are included. All asset identifiers remain the same in every language so that you can find the corresponding files. This manual is available in English, Simplified Chinese, Japanese and Korean; the optional workbench interface supports eight languages.
+
+2. Start in Unity
+Use a URP project. The tested environment is Unity 6000.3.21f1 with URP 17.3.0 on macOS Metal. Install Universal RP through Package Manager and assign your URP pipeline asset in Project Settings > Graphics and any Quality level that overrides it.
+Import the downloaded Asset Store package. For the separate full delivery, import Unity/ModularWeaponsStarter_URP.unitypackage. The imported root is Assets/ModularWeaponsStarter.
+Open Scenes/StarterWeapons.unity or Scenes/StarterComponents.unity under that root. In Play Mode, Native and Configured switch the five example weapons. Drag an asset from Prefabs/Weapons, Prefabs/Components or Prefabs/Ammunition into your own scene.
+Roots use metres, scale one and +Z forward. Keep child mounting transforms intact. Built-in and HDRP materials are not included. Windows execution has not been tested.
+
+3. Assemblies and paired finishes
+Configured prefabs include the required geometry and materials. Make a copy before editing. StarterConfiguration.SetConfigured(bool) switches the supplied static assemblies; it does not compute new attachment positions.
+StarterFinishGroups keeps two finish pairs: material1 + metal1 and material2 + metal2. SetPair(1, bodyColor, metalColor) or SetPair(2, bodyColor, metalColor) applies color overrides while retaining textures and PBR response. RestoreOriginalFinishes restores the component defaults. Coordinate ownership if another script uses renderer property blocks. Editing a shared material affects every asset that uses it.
+Lenses and reticle artwork stay separate. Reticles are already present once in each optic prefab; do not add another plane.
+Foregrip_21, TacticalDevice_7, Optic_Reflex_17, Optic_Scope_9 and Stock_18 have additional checked routes on native AR_45 sockets. Use Prefabs/Alternatives. Replacing their supporting handguard/rail or using another host requires a new fit check.
+
+4. Optional browser workbench
+In the imported Unity package, extract Source/Workbench_source.zip to a writable folder outside Assets. In the separate full delivery, open the outer Workbench folder. Keep Start.bat, Start.command and the inner Workbench folder together.
+Install Python 3.8+; no additional Python packages are needed. Double-click Start.bat on Windows or Start.command on macOS. Keep the server terminal open; Ctrl+C stops it. Do not open the workbench index.html directly.
+From the folder containing the launchers, an alternative is: python3 Workbench/Start.py --port 8791. On Windows use: py -3 Workbench/Start.py --port 8791. Use this if another product occupies port 8790.
+Choose a weapon and a mounting point to list compatible included attachments. Import a JSON file from Configurations: _Bare restores the native weapon, the other files load prepared builds. Alternatives contains five extra fit examples. These configurations are beside the launchers in the source archive, or at the root of the separate full delivery. Export your own configuration before closing. Browser JSON is not a Unity prefab import format.
+The top menus offer English, Simplified Chinese, Japanese, Spanish, French, Korean, Russian and Italian, plus Dark/Light backgrounds. Preferences are stored per browser origin when storage is available; a different port is a different origin.
+
+5. Ammunition and empty clip
+The 117 entries comprise 58 complete cartridge appearances, 52 projectile states and 7 case states. Some appearances share geometry. Only the existing forms are included; missing projectile/case forms are not invented. The five caliber families and exact counts are listed below.
+In Unity, use Prefabs/Ammunition. IDs ending in _Full, _Projectile and _Case identify the visual state; case indices are independent because several variants can share a case. AmmoClip_1 is a separate empty clip associated with AR_43. It is outside the 117-entry count.
+Drag the desired prefab into your scene and arrange it as a static prop. Ammunition and the clip are not installed through the weapon workbench. Automatic loading, ejection, magazine filling and projectile/ballistic logic are not included.
+The separate full delivery provides editable BLEND, FBX and GLB files under Ammunition. Raw FBX may require material-channel reconstruction; the Unity prefabs already have assigned URP materials.
+
+6. Apply camouflage in Unity
+Textures/Camouflage contains Texture_18–Texture_37: 20 individual 1024 × 1024 sRGB base-color PNGs. Materials/Camouflage contains 20 URP Lit examples. A 4096 × 4096 selection atlas is also included; each atlas tile has 768 × 768 effective pixels, not 4K detail per pattern. Prefer individual images for better detail and less atlas bleed.
+Duplicate your prefab and a chosen material. Assign the example material only to a selected opaque mesh/material slot. Examples use white tint, metallic 0 and smoothness 0.35; adjust these values to suit the surface. To retain an existing material’s normal/metal maps, duplicate that material and replace only its Base Map, then inspect the result.
+Camouflage uses existing model UVs. Seams and distortion depend on those UVs; these patterns are base color only, not complete PBR sets. Seamless repeat has not been verified. Use Clamp and a single 0–1 UV region where appropriate. The examples do not add a runtime texture switcher.
+Atlas entries and bottom-left UV coordinates are in Documentation/Camouflage.json: atlasUV = localUV * scale + offset. Keep lenses and reticles on their original materials. Native prefab finishes are unchanged.
+
+7. Apply camouflage in the workbench
+Open Surfaces, choose the intended surface group and select Texture_18–Texture_37. Use Decal for a non-repeating projection, then adjust its scale and position. Restore returns that group to its native finish.
+The workbench uses projection, while the supplied Unity materials use model UVs. A workbench configuration therefore does not promise an identical camouflage layout in Unity. Record or export your configuration when you want to reuse the browser result.
+
+8. Troubleshooting and scope
+Pink materials: verify the active URP pipeline and import the complete package with its material/texture dependencies. Missing texture: check the referenced image and URP material rather than replacing every slot.
+Blank workbench or connection refused: keep the local server running, use its HTTP address, and check Python installation and port conflicts. A port change also changes the browser preference storage location.
+Wrong appearance after recoloring: restore finish overrides, verify the selected material/metal pair and check that a shared material was not unintentionally edited. Avoid applying camouflage to lenses or reticles.
+This is a static modular art pack. Rigs, animation, gameplay controllers, firing logic, audio, colliders and LODs are not included. Optics are visual artwork without calibrated zoom or optical simulation. Compatibility is limited to the documented examples; a new host requires checking.
+20 camouflage base-color patterns were generated with AI. Other AI-assisted steps and manual review are disclosed in Documentation/AI_Workflow.txt. Keep Third-Party Notices.txt and the included Three.js MIT license with the workbench.
+
+Weapon | Caliber | Full | Projectile | Case
+AR_45 | 5.56 x 45 mm | 13 | 13 | 1
+AR_16 | 7.62 x 39 mm | 10 | 10 | 1
+Pistol_9 | .45 ACP | 9 | 9 | 3
+Shotgun_10 | 12 Gauge | 23 | 17 | 1
+AR_43 | 7.62 x 63 mm | 3 | 3 | 1
+
+
+ORIGINAL AMMUNITION — 2026-10-15
+
+This pack adds 9 fictional cartridge appearances and 9 matching standalone projectiles (18 prefabs). Each caliber selection matches this pack's weapon photographs.
+
+Unity: Prefabs/Ammunition/Original. Editable Blend/FBX/GLB: Sources/OriginalAmmunition_source.zip. Base Color and metal/roughness finishes are included; Unity prefabs use URP Lit with converted metallic/smoothness maps. Drag the prefabs into a scene to preview. These are static game-art props without loading, firing or ballistic logic. Colors and profiles are fictional, not real ammunition identification. Original_Ammunition.json lists every neutral ID. Existing ammunition, weapons and attachments are retained.

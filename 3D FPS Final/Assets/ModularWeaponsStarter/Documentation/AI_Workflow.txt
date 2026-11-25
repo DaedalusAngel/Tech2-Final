@@ -1,0 +1,6 @@
+AI-Assisted Workflow
+
+Most assets were created manually. AI tools assisted with attachment placement,
+texture atlas creation, and the development of a local browser-based model viewer.
+The included camouflage base-color patterns were generated with AI.
+The assets were refined through manual review and technical validation.

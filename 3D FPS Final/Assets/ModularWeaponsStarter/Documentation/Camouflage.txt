@@ -1,0 +1,23 @@
+CAMOUFLAGE TEXTURES
+20 optional AI-generated base-color patterns, 1024 x 1024 PNG each.
+An optional 4096 x 4096 atlas contains the same 20 patterns (768 x 768
+effective pixels per pattern, with 16-pixel extruded gutters).
+These are base-color patterns, not complete PBR texture sets. Seamless tiling
+is not verified; use Clamp and one 0-1 UV region. Atlas UV scales and offsets
+use bottom-left coordinates; atlasUV = localUV * scale + offset.
+Prefer the individual images for higher resolution and to avoid atlas bleed.
+
+UNITY
+Textures/Camouflage contains the images. Materials/Camouflage contains 20
+URP Lit example materials with their base maps assigned, white tint,
+metallic 0 and smoothness 0.35. Duplicate a material to adjust its finish.
+Assign an example only to a chosen opaque surface on your own prefab copy.
+It uses the model's existing UVs; results and seams depend on the UV layout.
+Do not replace lenses or reticle artwork. Native prefab materials are unchanged.
+These optional examples do not add a runtime texture-switching system.
+
+BROWSER WORKBENCH
+Open Surfaces, select a surface group, and choose Texture_18 through Texture_37.
+Use Decal mode for non-repeating projection; adjust scale and position.
+Restore the selected surface to recover its original finish. Workbench
+projection differs from Unity's UV-mapped example materials.

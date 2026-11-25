@@ -1,0 +1,344 @@
+{
+  "patternCount": 20,
+  "individualResolution": [
+    1024,
+    1024
+  ],
+  "atlasResolution": [
+    4096,
+    4096
+  ],
+  "atlasFile": "Camouflage_Atlas_baseColor.png",
+  "atlasSHA256": "c1a61dff794c7486ec5cb381193191753f72a538a216edf7e5ddfd261377e96f",
+  "atlasTileResolution": [
+    768,
+    768
+  ],
+  "colorSpace": "sRGB",
+  "defaultWrap": "Clamp",
+  "seamlessRepeatVerified": false,
+  "maps": "Base color only",
+  "aiGeneratedPatterns": true,
+  "patterns": [
+    {
+      "id": "Texture_18",
+      "name": "Temperate Woodland",
+      "file": "Texture_18/Texture_18_baseColor.png",
+      "sha256": "8b02609a0767da8315699aa8365b2ab1b2b993036fe386efdf8ea99ce51f7ff2",
+      "unityTexture": "Textures/Camouflage/Texture_18_baseColor.png",
+      "unityMaterial": "Materials/Camouflage/Texture_18.mat",
+      "atlasUVScale": [
+        0.1875,
+        0.1875
+      ],
+      "atlasUVOffset": [
+        0.015625,
+        0.796875
+      ]
+    },
+    {
+      "id": "Texture_19",
+      "name": "Tropical Tiger",
+      "file": "Texture_19/Texture_19_baseColor.png",
+      "sha256": "beb16ea54ccac24769031a575027b0a347b705605f1c2027658033067372b1ec",
+      "unityTexture": "Textures/Camouflage/Texture_19_baseColor.png",
+      "unityMaterial": "Materials/Camouflage/Texture_19.mat",
+      "atlasUVScale": [
+        0.1875,
+        0.1875
+      ],
+      "atlasUVOffset": [
+        0.2109375,
+        0.796875
+      ]
+    },
+    {
+      "id": "Texture_20",
+      "name": "Moss Fleck",
+      "file": "Texture_20/Texture_20_baseColor.png",
+      "sha256": "ae1f635d844b76531d0d2301dc509583e5ba3cae24e894cbb3f2dce56b886d6f",
+      "unityTexture": "Textures/Camouflage/Texture_20_baseColor.png",
+      "unityMaterial": "Materials/Camouflage/Texture_20.mat",
+      "atlasUVScale": [
+        0.1875,
+        0.1875
+      ],
+      "atlasUVOffset": [
+        0.40625,
+        0.796875
+      ]
+    },
+    {
+      "id": "Texture_21",
+      "name": "Marsh Reed",
+      "file": "Texture_21/Texture_21_baseColor.png",
+      "sha256": "7c6c0ad22facdbec3f9f75812b618d0fafe4a3e484c69af25dbcba07f1aa58c5",
+      "unityTexture": "Textures/Camouflage/Texture_21_baseColor.png",
+      "unityMaterial": "Materials/Camouflage/Texture_21.mat",
+      "atlasUVScale": [
+        0.1875,
+        0.1875
+      ],
+      "atlasUVOffset": [
+        0.6015625,
+        0.796875
+      ]
+    },
+    {
+      "id": "Texture_22",
+      "name": "Autumn Canopy",
+      "file": "Texture_22/Texture_22_baseColor.png",
+      "sha256": "6fa580b5860c84d3eb1ad19e9228e55580555b8f2d8fee039d843a7f4ebe35d5",
+      "unityTexture": "Textures/Camouflage/Texture_22_baseColor.png",
+      "unityMaterial": "Materials/Camouflage/Texture_22.mat",
+      "atlasUVScale": [
+        0.1875,
+        0.1875
+      ],
+      "atlasUVOffset": [
+        0.796875,
+        0.796875
+      ]
+    },
+    {
+      "id": "Texture_23",
+      "name": "Dune Cloud",
+      "file": "Texture_23/Texture_23_baseColor.png",
+      "sha256": "ace14def37934d3d79b2d6ed1578882f425d3872232fc909af7d726c5f88d59c",
+      "unityTexture": "Textures/Camouflage/Texture_23_baseColor.png",
+      "unityMaterial": "Materials/Camouflage/Texture_23.mat",
+      "atlasUVScale": [
+        0.1875,
+        0.1875
+      ],
+      "atlasUVOffset": [
+        0.015625,
+        0.6015625
+      ]
+    },
+    {
+      "id": "Texture_24",
+      "name": "Desert Pebble",
+      "file": "Texture_24/Texture_24_baseColor.png",
+      "sha256": "c65e7c7592acdbe8a464298aa42d6686da17c8752449c6cdee480ac33f9bdf40",
+      "unityTexture": "Textures/Camouflage/Texture_24_baseColor.png",
+      "unityMaterial": "Materials/Camouflage/Texture_24.mat",
+      "atlasUVScale": [
+        0.1875,
+        0.1875
+      ],
+      "atlasUVOffset": [
+        0.2109375,
+        0.6015625
+      ]
+    },
+    {
+      "id": "Texture_25",
+      "name": "Badlands Shard",
+      "file": "Texture_25/Texture_25_baseColor.png",
+      "sha256": "36bdf3d57cae6000c46ebf093aa64f24ab85b8bb103eed454fa250a57593f793",
+      "unityTexture": "Textures/Camouflage/Texture_25_baseColor.png",
+      "unityMaterial": "Materials/Camouflage/Texture_25.mat",
+      "atlasUVScale": [
+        0.1875,
+        0.1875
+      ],
+      "atlasUVOffset": [
+        0.40625,
+        0.6015625
+      ]
+    },
+    {
+      "id": "Texture_26",
+      "name": "Arid Digital",
+      "file": "Texture_26/Texture_26_baseColor.png",
+      "sha256": "95ad52944b5eb8905e587dfe382eb35c6e70fb44e03b03bb5dc6e05664376d81",
+      "unityTexture": "Textures/Camouflage/Texture_26_baseColor.png",
+      "unityMaterial": "Materials/Camouflage/Texture_26.mat",
+      "atlasUVScale": [
+        0.1875,
+        0.1875
+      ],
+      "atlasUVOffset": [
+        0.6015625,
+        0.6015625
+      ]
+    },
+    {
+      "id": "Texture_27",
+      "name": "Alpine Snow",
+      "file": "Texture_27/Texture_27_baseColor.png",
+      "sha256": "553c5468f363f1839e5599477abef5ebf571c02b4de5259c9c9abaca76cb2b50",
+      "unityTexture": "Textures/Camouflage/Texture_27_baseColor.png",
+      "unityMaterial": "Materials/Camouflage/Texture_27.mat",
+      "atlasUVScale": [
+        0.1875,
+        0.1875
+      ],
+      "atlasUVOffset": [
+        0.796875,
+        0.6015625
+      ]
+    },
+    {
+      "id": "Texture_28",
+      "name": "Glacier Shard",
+      "file": "Texture_28/Texture_28_baseColor.png",
+      "sha256": "f9013991bd768df699215441a803bc0805a87bf3750df983f67dbb4b917115d6",
+      "unityTexture": "Textures/Camouflage/Texture_28_baseColor.png",
+      "unityMaterial": "Materials/Camouflage/Texture_28.mat",
+      "atlasUVScale": [
+        0.1875,
+        0.1875
+      ],
+      "atlasUVOffset": [
+        0.015625,
+        0.40625
+      ]
+    },
+    {
+      "id": "Texture_29",
+      "name": "Winter Digital",
+      "file": "Texture_29/Texture_29_baseColor.png",
+      "sha256": "680adc27735c8994ff3e2ada545b522ffc6137a1c09c645d24e1fdc82b76636c",
+      "unityTexture": "Textures/Camouflage/Texture_29_baseColor.png",
+      "unityMaterial": "Materials/Camouflage/Texture_29.mat",
+      "atlasUVScale": [
+        0.1875,
+        0.1875
+      ],
+      "atlasUVOffset": [
+        0.2109375,
+        0.40625
+      ]
+    },
+    {
+      "id": "Texture_30",
+      "name": "Concrete Urban",
+      "file": "Texture_30/Texture_30_baseColor.png",
+      "sha256": "563be74e4198fd0a1c4d83cbfdf6460086c043f8b918b90b064a4f2478060f5b",
+      "unityTexture": "Textures/Camouflage/Texture_30_baseColor.png",
+      "unityMaterial": "Materials/Camouflage/Texture_30.mat",
+      "atlasUVScale": [
+        0.1875,
+        0.1875
+      ],
+      "atlasUVOffset": [
+        0.40625,
+        0.40625
+      ]
+    },
+    {
+      "id": "Texture_31",
+      "name": "Asphalt Digital",
+      "file": "Texture_31/Texture_31_baseColor.png",
+      "sha256": "718b47a4cc086c2ce7712cc9f6001c06702686c2564fce00f4938671daf143ff",
+      "unityTexture": "Textures/Camouflage/Texture_31_baseColor.png",
+      "unityMaterial": "Materials/Camouflage/Texture_31.mat",
+      "atlasUVScale": [
+        0.1875,
+        0.1875
+      ],
+      "atlasUVOffset": [
+        0.6015625,
+        0.40625
+      ]
+    },
+    {
+      "id": "Texture_32",
+      "name": "Midnight Tiger",
+      "file": "Texture_32/Texture_32_baseColor.png",
+      "sha256": "bb0072eeab1574cdf6f144e58dbadcc3f9e35cad3b4f61a9c35e7df029eec554",
+      "unityTexture": "Textures/Camouflage/Texture_32_baseColor.png",
+      "unityMaterial": "Materials/Camouflage/Texture_32.mat",
+      "atlasUVScale": [
+        0.1875,
+        0.1875
+      ],
+      "atlasUVOffset": [
+        0.796875,
+        0.40625
+      ]
+    },
+    {
+      "id": "Texture_33",
+      "name": "Coastal Dapple",
+      "file": "Texture_33/Texture_33_baseColor.png",
+      "sha256": "0e83ade4a72e710a742729b8e20018060f4448266e2dfecb61b1b0edbf218aa9",
+      "unityTexture": "Textures/Camouflage/Texture_33_baseColor.png",
+      "unityMaterial": "Materials/Camouflage/Texture_33.mat",
+      "atlasUVScale": [
+        0.1875,
+        0.1875
+      ],
+      "atlasUVOffset": [
+        0.015625,
+        0.2109375
+      ]
+    },
+    {
+      "id": "Texture_34",
+      "name": "Volcanic Splinter",
+      "file": "Texture_34/Texture_34_baseColor.png",
+      "sha256": "ea97df3f30edef755b5bf8c3899cdc4340aa2f0a44dd58f4a0784e3c7a5903cb",
+      "unityTexture": "Textures/Camouflage/Texture_34_baseColor.png",
+      "unityMaterial": "Materials/Camouflage/Texture_34.mat",
+      "atlasUVScale": [
+        0.1875,
+        0.1875
+      ],
+      "atlasUVOffset": [
+        0.2109375,
+        0.2109375
+      ]
+    },
+    {
+      "id": "Texture_35",
+      "name": "Lichen Stone",
+      "file": "Texture_35/Texture_35_baseColor.png",
+      "sha256": "1a867a17e2916df0974de6e9b553b4f7ee78af2a78f280dc4438de3e272a852c",
+      "unityTexture": "Textures/Camouflage/Texture_35_baseColor.png",
+      "unityMaterial": "Materials/Camouflage/Texture_35.mat",
+      "atlasUVScale": [
+        0.1875,
+        0.1875
+      ],
+      "atlasUVOffset": [
+        0.40625,
+        0.2109375
+      ]
+    },
+    {
+      "id": "Texture_36",
+      "name": "Violet Fracture",
+      "file": "Texture_36/Texture_36_baseColor.png",
+      "sha256": "fc11a3942ef23a5097c5b0faf13576bd58d72027d7a11c4088595b42529221a3",
+      "unityTexture": "Textures/Camouflage/Texture_36_baseColor.png",
+      "unityMaterial": "Materials/Camouflage/Texture_36.mat",
+      "atlasUVScale": [
+        0.1875,
+        0.1875
+      ],
+      "atlasUVOffset": [
+        0.6015625,
+        0.2109375
+      ]
+    },
+    {
+      "id": "Texture_37",
+      "name": "Copper Brush",
+      "file": "Texture_37/Texture_37_baseColor.png",
+      "sha256": "0d66d65c0f898c8efa860e6e44b711a76e1f7ba38ff7a82660d8613dd174cda7",
+      "unityTexture": "Textures/Camouflage/Texture_37_baseColor.png",
+      "unityMaterial": "Materials/Camouflage/Texture_37.mat",
+      "atlasUVScale": [
+        0.1875,
+        0.1875
+      ],
+      "atlasUVOffset": [
+        0.796875,
+        0.2109375
+      ]
+    }
+  ]
+}
