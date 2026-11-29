@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 5ace2a89c3ef298499b7b20434577e6f
+PrefabImporter:
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+AssetOrigin:
+  serializedVersion: 1
+  productId: 383440
+  packageName: Japanese Paper Lantern + Light Flickering Script
+  packageVersion: 1.0
+  assetPath: Assets/PaperLantern/Prefabs/LightTestWall.prefab
+  uploadId: 925176
