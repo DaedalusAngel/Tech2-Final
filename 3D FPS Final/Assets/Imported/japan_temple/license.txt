@@ -1,0 +1,11 @@
+Model Information:
+* title:	japan temple
+* source:	https://sketchfab.com/3d-models/japan-temple-6d63bfc399a0473c87578c3b096167c9
+* author:	local.yany (https://sketchfab.com/local.yany)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "japan temple" (https://sketchfab.com/3d-models/japan-temple-6d63bfc399a0473c87578c3b096167c9) by local.yany (https://sketchfab.com/local.yany) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
