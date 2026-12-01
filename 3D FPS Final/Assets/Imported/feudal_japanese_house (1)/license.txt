@@ -1,0 +1,11 @@
+Model Information:
+* title:	Feudal Japanese House
+* source:	https://sketchfab.com/3d-models/feudal-japanese-house-c5033b1e8bd54ec1a6717fd5ca84f63a
+* author:	local.yany (https://sketchfab.com/local.yany)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Feudal Japanese House" (https://sketchfab.com/3d-models/feudal-japanese-house-c5033b1e8bd54ec1a6717fd5ca84f63a) by local.yany (https://sketchfab.com/local.yany) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
