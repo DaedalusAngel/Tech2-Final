@@ -7,15 +7,18 @@ public class Bullet : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
+        // Ignore trigger zones (detection areas etc.) and the player.
+        if (other.isTrigger || other.CompareTag("Player"))
+            return;
+
         if (other.CompareTag("Enemy"))
         {
-            other.GetComponent<EnemyHealth>().TakeDamage(damageValue);
-            if (destroyOnHit)
-                Destroy(gameObject);
+            EnemyHealth health = other.GetComponentInParent<EnemyHealth>();
+            if (health != null)
+                health.TakeDamage(damageValue);
         }
-        else if (other.CompareTag("Untagged"))
-        {
+
+        if (destroyOnHit)
             Destroy(gameObject);
-        }
     }
 }

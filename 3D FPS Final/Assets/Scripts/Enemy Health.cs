@@ -7,14 +7,15 @@ public class EnemyHealth : MonoBehaviour
     bool isDead = false;
     Collider enemyColl;
 
-    public void  TakeDamage(float damageAmount)
+    public void TakeDamage(float damageAmount)
     {
         hitPoints -= damageAmount;
     }
 
     void Awake()
     {
-        enemyColl = GetComponent<Collider>();
+        // Search children too, in case the collider isn't on the root object.
+        enemyColl = GetComponentInChildren<Collider>();
     }
 
     public bool IsDead()
@@ -27,7 +28,10 @@ public class EnemyHealth : MonoBehaviour
         if (hitPoints <= 0 && !isDead)
         {
             isDead = true;
-            enemyColl.enabled = false;
+
+            if (enemyColl != null)
+                enemyColl.enabled = false;
+
             Destroy(gameObject);
         }
     }
