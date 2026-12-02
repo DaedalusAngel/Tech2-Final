@@ -13,7 +13,6 @@ public class EnemyHealth : MonoBehaviour
 
     void Awake()
     {
-        // Search children too, in case these aren't on the root object.
         enemyColl = GetComponentInChildren<Collider>();
         animator = GetComponentInChildren<Animator>();
         agent = GetComponent<NavMeshAgent>();
@@ -26,6 +25,8 @@ public class EnemyHealth : MonoBehaviour
 
     public void TakeDamage(float damageAmount)
     {
+        Debug.Log(name + " took damage, HP left: " + (hitPoints - damageAmount));
+
         if (isDead) return;
 
         hitPoints -= damageAmount;
@@ -39,28 +40,30 @@ public class EnemyHealth : MonoBehaviour
     void Die()
     {
         isDead = true;
+        Debug.Log(name + " Die() called");
 
         if (enemyColl != null)
             enemyColl.enabled = false;
 
-        // Stop movement
         if (agent != null)
         {
             agent.isStopped = true;
             agent.enabled = false;
         }
 
-        // Switch off every other script on the enemy (AI, attack, animation)
+        // Stop a pending arrow. The coroutine runs on EnemyArcher, so stop it there.
+        EnemyArcher archer = GetComponent<EnemyArcher>();
+        if (archer != null)
+            archer.StopAllCoroutines();
+
         foreach (MonoBehaviour script in GetComponents<MonoBehaviour>())
         {
             if (script != this)
                 script.enabled = false;
         }
 
-        // Play death animation
         if (animator != null)
         {
-            animator.ResetTrigger("Attack");
             animator.SetTrigger("Die");
         }
 
