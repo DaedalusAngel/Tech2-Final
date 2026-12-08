@@ -25,11 +25,11 @@ public class EnemyHealth : MonoBehaviour
 
     public void TakeDamage(float damageAmount)
     {
-        Debug.Log(name + " took damage, HP left: " + (hitPoints - damageAmount));
-
+        // Ignore hits on a dead enemy (also stops the Console spam)
         if (isDead) return;
 
         hitPoints -= damageAmount;
+        Debug.Log(name + " took damage, HP left: " + hitPoints);
 
         if (hitPoints <= 0)
         {
@@ -39,6 +39,7 @@ public class EnemyHealth : MonoBehaviour
 
     void Die()
     {
+        if (isDead) return;
         isDead = true;
         Debug.Log(name + " Die() called");
 
@@ -47,15 +48,17 @@ public class EnemyHealth : MonoBehaviour
 
         if (agent != null)
         {
-            agent.isStopped = true;
+            if (agent.isOnNavMesh)
+                agent.isStopped = true;
             agent.enabled = false;
         }
 
-        // Stop a pending arrow. The coroutine runs on EnemyArcher, so stop it there.
+        // Stop a pending arrow and mark the archer as dead
         EnemyArcher archer = GetComponent<EnemyArcher>();
         if (archer != null)
-            archer.StopAllCoroutines();
+            archer.StopShooting();
 
+        // Disable every other script on this object (movement, attack, etc.)
         foreach (MonoBehaviour script in GetComponents<MonoBehaviour>())
         {
             if (script != this)
@@ -63,9 +66,7 @@ public class EnemyHealth : MonoBehaviour
         }
 
         if (animator != null)
-        {
             animator.SetTrigger("Die");
-        }
 
         Destroy(gameObject, destroyDelay);
     }
