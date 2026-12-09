@@ -184,6 +184,16 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::EnemyAI
   speed: 2
   rotationSpeed: 5
+  patrolPoints: []
+  waitTimeAtPoint: 1.5
+  obstacleMask:
+    serializedVersion: 2
+    m_Bits: 2048
+  sightRange: 15
+  fieldOfView: 110
+  hearingRange: 4
+  eyeHeight: 1.6
+  searchTime: 3
   shootRange: 15
 --- !u!136 &8453916175193012725
 CapsuleCollider:

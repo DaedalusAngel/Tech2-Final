@@ -10,8 +10,20 @@ public class WeaponFire : MonoBehaviour
     [SerializeField] private float BulletLifetime = 5f;
 
     [Header("Fire Rate")]
-    [Tooltip("Seconds between shots.")]
-    [SerializeField] private float FireRate = 0.15f;
+    [Tooltip("Seconds between shots. 0.1 = about 600 rounds per minute.")]
+    [SerializeField] private float FireRate = 0.1f;
+    [Tooltip("On: hold the button to keep firing (AR). Off: one shot per click (pistol, shotgun).")]
+    [SerializeField] private bool FullAuto = true;
+
+    [Header("Spread / Shotgun")]
+    [Tooltip("Bullets fired per shot. 1 for AR and pistol, about 8 for a shotgun.")]
+    [SerializeField] private int PelletsPerShot = 1;
+    [Tooltip("Random spread in degrees, applied to every bullet. 0 = perfectly accurate.")]
+    [SerializeField] private float Spread = 0f;
+
+    [Header("Ammo")]
+    [Tooltip("Optional. Leave empty for unlimited ammo. Auto-finds a WeaponAmmo on this object.")]
+    [SerializeField] private WeaponAmmo Ammo;
 
     [Header("Muzzle Flash")]
     [Tooltip("Drag the flash PREFAB from the Project window (not an object from the scene).")]
@@ -36,7 +48,8 @@ public class WeaponFire : MonoBehaviour
             return;
         }
 
-        shootAction.started += OnAttackButtonPressed;
+        if (Ammo == null)
+            Ammo = GetComponent<WeaponAmmo>();
 
         // Colliders on the player/weapon, so bullets can ignore them.
         ownColliders = transform.root.GetComponentsInChildren<Collider>();
@@ -45,9 +58,26 @@ public class WeaponFire : MonoBehaviour
             MuzzleLight.enabled = false;
     }
 
-    private void OnAttackButtonPressed(InputAction.CallbackContext context)
+    private void OnDisable()
     {
-        Shoot();
+        // Don't leave a flash light stuck on when the weapon is swapped away.
+        if (MuzzleLight != null)
+            MuzzleLight.enabled = false;
+    }
+
+    private void Update()
+    {
+        if (shootAction == null)
+            return;
+
+        // Full auto: fire every FireRate seconds while held.
+        // Semi auto: fire once per press.
+        bool wantsToFire = FullAuto
+            ? shootAction.IsPressed()
+            : shootAction.WasPressedThisFrame();
+
+        if (wantsToFire)
+            Shoot();
     }
 
     private void Shoot()
@@ -61,12 +91,27 @@ public class WeaponFire : MonoBehaviour
             return;
         }
 
-        // DEBUG: draws a red line (Scene view) showing the direction the bullet is sent.
-        Debug.DrawRay(FirePoint.position, FirePoint.forward * 5f, Color.red, 3f);
+        // Out of ammo or reloading: no shot, no fire-rate delay used.
+        // One trigger pull uses ONE round, however many pellets it fires.
+        if (Ammo != null && !Ammo.TryConsumeRound())
+            return;
 
         NextFireTime = Time.time + FireRate;
 
-        GameObject newBullet = Instantiate(BulletPrefab, FirePoint.position, FirePoint.rotation);
+        int pellets = Mathf.Max(1, PelletsPerShot);
+        for (int i = 0; i < pellets; i++)
+            FireBullet();
+
+        PlayMuzzleFlash();
+    }
+
+    private void FireBullet()
+    {
+        // Random spread inside a cone around the barrel direction
+        Vector2 r = Random.insideUnitCircle * Spread;
+        Vector3 direction = FirePoint.rotation * Quaternion.Euler(r.y, r.x, 0f) * Vector3.forward;
+
+        GameObject newBullet = Instantiate(BulletPrefab, FirePoint.position, Quaternion.LookRotation(direction));
 
         // Stop the bullet from colliding with the player or the weapon itself.
         foreach (Collider bulletCol in newBullet.GetComponentsInChildren<Collider>())
@@ -79,12 +124,10 @@ public class WeaponFire : MonoBehaviour
 
         if (newBullet.TryGetComponent(out Rigidbody rb))
         {
-            rb.linearVelocity = FirePoint.forward * ShootForce;
+            rb.linearVelocity = direction * ShootForce;
         }
 
         Destroy(newBullet, BulletLifetime);
-
-        PlayMuzzleFlash();
     }
 
     private void PlayMuzzleFlash()
@@ -116,11 +159,5 @@ public class WeaponFire : MonoBehaviour
     private void HideMuzzleLight()
     {
         MuzzleLight.enabled = false;
-    }
-
-    private void OnDestroy()
-    {
-        if (shootAction != null)
-            shootAction.started -= OnAttackButtonPressed;
     }
 }
