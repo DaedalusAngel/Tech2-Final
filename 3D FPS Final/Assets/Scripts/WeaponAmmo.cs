@@ -15,6 +15,14 @@ public class WeaponAmmo : MonoBehaviour
     [Tooltip("Start reloading automatically when the magazine runs out.")]
     [SerializeField] private bool AutoReloadWhenEmpty = true;
 
+    [Header("Sound")]
+    [Tooltip("Played when a reload starts. Ideally about as long as Reload Time.")]
+    [SerializeField] private AudioClip ReloadSound;
+    [Tooltip("Played when you pull the trigger with no ammo at all.")]
+    [SerializeField] private AudioClip EmptyClickSound;
+    [Range(0f, 1f)]
+    [SerializeField] private float SoundVolume = 1f;
+
     [Header("UI")]
     [Tooltip("Drag a TextMeshPro text object from your Canvas here.")]
     [SerializeField] private TMP_Text AmmoText;
@@ -25,6 +33,8 @@ public class WeaponAmmo : MonoBehaviour
 
     private InputAction reloadAction;
     private Coroutine reloadRoutine;
+    private AudioSource audioSource;
+    private float nextClickTime = 0f;
 
     private void Awake()
     {
@@ -34,6 +44,13 @@ public class WeaponAmmo : MonoBehaviour
 
     private void Start()
     {
+        // Uses an Audio Source on this object, or adds one automatically.
+        audioSource = GetComponent<AudioSource>();
+        if (audioSource == null)
+            audioSource = gameObject.AddComponent<AudioSource>();
+        audioSource.playOnAwake = false;
+        audioSource.spatialBlend = 0f;
+
         // Uses a "Reload" action if your Input Actions asset has one,
         // otherwise falls back to the R key.
         reloadAction = InputSystem.actions.FindAction("Reload");
@@ -77,8 +94,11 @@ public class WeaponAmmo : MonoBehaviour
 
         if (CurrentAmmo <= 0)
         {
-            if (AutoReloadWhenEmpty)
+            if (AutoReloadWhenEmpty && ReserveAmmo > 0)
                 StartReload();
+            else
+                PlayEmptyClick();   // nothing left to reload with
+
             return false;
         }
 
@@ -105,6 +125,7 @@ public class WeaponAmmo : MonoBehaviour
     {
         IsReloading = true;
         UpdateUI();
+        PlaySound(ReloadSound);
 
         yield return new WaitForSeconds(ReloadTime);
 
@@ -124,6 +145,23 @@ public class WeaponAmmo : MonoBehaviour
     {
         ReserveAmmo = Mathf.Min(ReserveAmmo + amount, MaxReserve);
         UpdateUI();
+    }
+
+    private void PlayEmptyClick()
+    {
+        // Throttled, because full-auto calls this every frame while the trigger is held.
+        if (Time.time < nextClickTime) return;
+        nextClickTime = Time.time + 0.3f;
+
+        PlaySound(EmptyClickSound);
+    }
+
+    private void PlaySound(AudioClip clip)
+    {
+        if (clip == null || audioSource == null) return;
+
+        audioSource.pitch = 1f;   // WeaponFire changes pitch per shot, so reset it here
+        audioSource.PlayOneShot(clip, SoundVolume);
     }
 
     private void UpdateUI()

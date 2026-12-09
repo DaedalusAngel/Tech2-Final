@@ -15027,6 +15027,9 @@ MonoBehaviour:
   PelletsPerShot: 1
   Spread: 0
   Ammo: {fileID: 0}
+  ShootSound: {fileID: 8300000, guid: 99348524f0ef5b3469b6d1976f17370c, type: 3}
+  ShootVolume: 0.75
+  PitchVariation: 0.05
   MuzzleFlashPrefab: {fileID: 100006, guid: 30b4cc2728d8cec499fad63ba93785a4, type: 3}
   MuzzleFlashLifetime: 0.1
   MuzzleLight: {fileID: 0}
@@ -15044,10 +15047,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WeaponAmmo
   MagazineSize: 12
-  StartingReserve: 60
+  StartingReserve: 72
   MaxReserve: 120
-  ReloadTime: 1.5
-  AutoReloadWhenEmpty: 1
+  ReloadTime: 0.667
+  AutoReloadWhenEmpty: 0
+  ReloadSound: {fileID: 8300000, guid: 0691163014aba1549afecc26fec14ab4, type: 3}
+  EmptyClickSound: {fileID: 0}
+  SoundVolume: 0.5
   AmmoText: {fileID: 348042535}
 --- !u!1 &111268841 stripped
 GameObject:
@@ -107091,10 +107097,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WeaponAmmo
   MagazineSize: 30
-  StartingReserve: 90
-  MaxReserve: 180
-  ReloadTime: 2
+  StartingReserve: 300
+  MaxReserve: 330
+  ReloadTime: 0.75
   AutoReloadWhenEmpty: 1
+  ReloadSound: {fileID: 8300000, guid: d80439cbec359c2429722491566cc218, type: 3}
+  EmptyClickSound: {fileID: 0}
+  SoundVolume: 0.5
   AmmoText: {fileID: 348042535}
 --- !u!1 &830596833 stripped
 GameObject:
@@ -211275,10 +211284,13 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WeaponAmmo
   MagazineSize: 6
-  StartingReserve: 24
+  StartingReserve: 42
   MaxReserve: 180
-  ReloadTime: 2.5
+  ReloadTime: 0.75
   AutoReloadWhenEmpty: 1
+  ReloadSound: {fileID: 8300000, guid: 0131125a5e370054d8c35f9d76872305, type: 3}
+  EmptyClickSound: {fileID: 0}
+  SoundVolume: 0.6
   AmmoText: {fileID: 348042535}
 --- !u!114 &1632913678
 MonoBehaviour:
@@ -211301,6 +211313,9 @@ MonoBehaviour:
   PelletsPerShot: 8
   Spread: 4
   Ammo: {fileID: 0}
+  ShootSound: {fileID: 8300000, guid: b322a4e6a9f59b04a82a3336dde02871, type: 3}
+  ShootVolume: 0.6
+  PitchVariation: 0.05
   MuzzleFlashPrefab: {fileID: 0}
   MuzzleFlashLifetime: 0.3
   MuzzleLight: {fileID: 0}
@@ -287498,6 +287513,14 @@ PrefabInstance:
     - target: {fileID: 5319255734849129695, guid: c5efc39a8aaf6e64ea40e9ad573e9b47, type: 3}
       propertyPath: ShootForce
       value: 35
+      objectReference: {fileID: 0}
+    - target: {fileID: 5319255734849129695, guid: c5efc39a8aaf6e64ea40e9ad573e9b47, type: 3}
+      propertyPath: ShootSound
+      value: 
+      objectReference: {fileID: 8300000, guid: 7a1788b10a259394b9019d21bef463ae, type: 3}
+    - target: {fileID: 5319255734849129695, guid: c5efc39a8aaf6e64ea40e9ad573e9b47, type: 3}
+      propertyPath: ShootVolume
+      value: 0.5
       objectReference: {fileID: 0}
     - target: {fileID: 8616685848737228372, guid: c5efc39a8aaf6e64ea40e9ad573e9b47, type: 3}
       propertyPath: m_Name

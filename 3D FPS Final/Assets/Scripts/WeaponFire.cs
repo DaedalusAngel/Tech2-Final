@@ -25,6 +25,14 @@ public class WeaponFire : MonoBehaviour
     [Tooltip("Optional. Leave empty for unlimited ammo. Auto-finds a WeaponAmmo on this object.")]
     [SerializeField] private WeaponAmmo Ammo;
 
+    [Header("Sound")]
+    [Tooltip("Played on every shot.")]
+    [SerializeField] private AudioClip ShootSound;
+    [Range(0f, 1f)]
+    [SerializeField] private float ShootVolume = 1f;
+    [Tooltip("Random pitch change per shot so rapid fire doesn't sound robotic. 0 = none.")]
+    [SerializeField] private float PitchVariation = 0.05f;
+
     [Header("Muzzle Flash")]
     [Tooltip("Drag the flash PREFAB from the Project window (not an object from the scene).")]
     [SerializeField] private GameObject MuzzleFlashPrefab;
@@ -37,9 +45,17 @@ public class WeaponFire : MonoBehaviour
     private float NextFireTime = 0f;
     private InputAction shootAction;
     private Collider[] ownColliders;
+    private AudioSource audioSource;
 
     private void Start()
     {
+        // Uses an Audio Source on this object, or adds one automatically.
+        audioSource = GetComponent<AudioSource>();
+        if (audioSource == null)
+            audioSource = gameObject.AddComponent<AudioSource>();
+        audioSource.playOnAwake = false;
+        audioSource.spatialBlend = 0f;   // 2D: same volume wherever you look
+
         shootAction = InputSystem.actions.FindAction("Attack");
 
         if (shootAction == null)
@@ -102,6 +118,7 @@ public class WeaponFire : MonoBehaviour
         for (int i = 0; i < pellets; i++)
             FireBullet();
 
+        PlayShootSound();
         PlayMuzzleFlash();
     }
 
@@ -128,6 +145,17 @@ public class WeaponFire : MonoBehaviour
         }
 
         Destroy(newBullet, BulletLifetime);
+    }
+
+    private void PlayShootSound()
+    {
+        if (ShootSound == null || audioSource == null)
+            return;
+
+        audioSource.pitch = 1f + Random.Range(-PitchVariation, PitchVariation);
+
+        // PlayOneShot lets shots overlap instead of cutting each other off.
+        audioSource.PlayOneShot(ShootSound, ShootVolume);
     }
 
     private void PlayMuzzleFlash()
