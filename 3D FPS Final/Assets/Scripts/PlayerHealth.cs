@@ -45,7 +45,18 @@ public class PlayerHealth : MonoBehaviour
         var fpc = GetComponent<StarterAssets.FirstPersonController>();
         if (fpc != null) fpc.enabled = false;
 
-        // Show Game Over and bring the cursor back
+        // Use the new defeat screen if the EnemyManager is in the scene
+        if (EnemyManager.Instance != null)
+        {
+            // No shooting while dead (during the short delay before the defeat screen)
+            foreach (WeaponFire weapon in GetComponentsInChildren<WeaponFire>(true))
+                weapon.enabled = false;
+
+            EnemyManager.Instance.PlayerDied();   // shows the DefeatPanel after a short delay
+            return;                               // don't freeze time here, the manager does it
+        }
+
+        // Fallback: your original game over panel
         if (gameOverPanel != null) gameOverPanel.SetActive(true);
         Cursor.lockState = CursorLockMode.None;
         Cursor.visible = true;
